@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact Us | DesignAgency</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f7fafa",
+                        "white": "#FFFFFF",
+                        "surface-container": "#ebeeee",
+                        "background": "#f7fafa",
+                        "primary": "#0e1a28",
+                        "surface-mid": "#232F3E",
+                        "on-surface-variant": "#44474c",
+                        "on-background": "#181c1d",
+                        "secondary-container": "#fe9800",
+                        "surface": "#f7fafa",
+                        "outline-variant": "#c5c6cc",
+                        "surface-container-high": "#e6e9e9",
+                        "secondary-fixed-dim": "#ffb86f",
+                        "inverse-primary": "#bbc7db",
+                        "tertiary-fixed-dim": "#c1c7d2",
+                        "on-secondary-container": "#643900",
+                        "on-secondary-fixed": "#2c1600",
+                        "inverse-surface": "#2d3131",
+                        "tertiary-container": "#292f38",
+                        "primary-container": "#232f3e",
+                        "tertiary": "#141a22",
+                        "secondary": "#8a5100",
+                        "primary-fixed-dim": "#bbc7db",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#535f70",
+                        "surface-variant": "#e0e3e3",
+                        "on-tertiary-fixed-variant": "#414750",
+                        "outline": "#75777c",
+                        "on-primary-container": "#8a97a9",
+                        "on-tertiary-fixed": "#161c24",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#9196a1",
+                        "action-yellow": "#FF9900",
+                        "surface-container-low": "#f1f4f4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#3c4858",
+                        "background-gray": "#EAEDED",
+                        "surface-dark": "#131921",
+                        "inverse-on-surface": "#eef1f1",
+                        "surface-container-highest": "#e0e3e3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-surface": "#181c1d",
+                        "tertiary-fixed": "#dde3ee",
+                        "primary-fixed": "#d7e3f7",
+                        "surface-dim": "#d7dbdb",
+                        "on-primary-fixed": "#101c2b",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #EAEDED; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .form-input-glow:focus { border-color: #FF9900; box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.2); }
+        .form-input-focus:focus { border-color: #FF9900; box-shadow: 0 0 0 3px rgba(255, 153, 0, 0.2); }
+    </style>
+</head>
+<body class="bg-background-gray font-body-md text-on-surface selection:bg-action-yellow selection:text-white">
+
+    <!-- ==========================================
+         DESKTOP / TABLET VERSION
+         ========================================== -->
+    <div class="hidden md:block">
+        <!-- TopNavBar -->
+        <header class="bg-surface-dark docked full-width top-0 z-50 sticky shadow-sm">
+            <div class="flex justify-between items-center w-full px-margin-desktop py-base max-w-container-max mx-auto h-16">
+                <a href="index.html" class="font-display-lg text-display-lg font-extrabold text-white tracking-tight">DesignAgency</a>
+                <nav class="hidden md:flex items-center gap-gutter">
+                    <a class="font-label-lg text-label-lg text-white/80 hover:text-white transition-colors duration-200" href="index.html">Home</a>
+                    <a class="font-label-lg text-label-lg text-white/80 hover:text-white transition-colors duration-200" href="service.html">Services</a>
+                    <a class="font-label-lg text-label-lg text-white/80 hover:text-white transition-colors duration-200" href="case_study.html">Portfolio</a>
+                    <a class="font-label-lg text-label-lg text-action-yellow border-b-2 border-action-yellow pb-1" href="contact.html">Contact</a>
+                </nav>
+                <div class="flex items-center gap-gutter">
+                    <a href="book.html" class="bg-action-yellow text-on-primary-fixed px-6 py-2 rounded font-label-lg text-label-lg font-bold hover:bg-[#E48900] transition-all duration-300 inline-block text-center">Start a Project</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="max-w-container-max mx-auto px-margin-desktop py-stack-lg">
+            <!-- Hero Section -->
+            <section class="mb-stack-lg">
+                <h1 class="font-display-lg text-display-lg text-primary mb-2">Let's build something remarkable.</h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">Have a challenge for our team? Whether you're scaling an enterprise platform or launching a disruptive startup, we're ready to partner with you.</p>
+            </section>
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-start">
+                <!-- Left Column: Inquiry Form -->
+                <div class="md:col-span-7 bg-white border border-outline-variant/30 rounded shadow-sm p-stack-lg">
+                    <h2 class="font-headline-lg text-headline-lg mb-6">Send an Inquiry</h2>
+                    <form class="space-y-6" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter">
+                            <div class="space-y-2">
+                                <label class="font-label-lg text-label-lg text-on-surface-variant">Full Name</label>
+                                <input class="w-full border-outline-variant border rounded px-4 py-3 font-body-md focus:border-action-yellow outline-none transition-all form-input-glow" placeholder="John Doe" required="" type="text"/>
+                            </div>
+                            <div class="space-y-2">
+                                <label class="font-label-lg text-label-lg text-on-surface-variant">Email Address</label>
+                                <input class="w-full border-outline-variant border rounded px-4 py-3 font-body-md focus:border-action-yellow outline-none transition-all form-input-glow" placeholder="john@example.com" required="" type="email"/>
+                            </div>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-lg text-label-lg text-on-surface-variant">Subject</label>
+                            <select class="w-full border-outline-variant border rounded px-4 py-3 font-body-md focus:border-action-yellow outline-none transition-all form-input-glow appearance-none bg-white">
+                                <option>New Project Proposal</option>
+                                <option>Partnership Inquiry</option>
+                                <option>Career Opportunities</option>
+                                <option>Technical Support</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="font-label-lg text-label-lg text-on-surface-variant">Message</label>
+                            <textarea class="w-full border-outline-variant border rounded px-4 py-3 font-body-md focus:border-action-yellow outline-none transition-all form-input-glow resize-none" placeholder="Tell us about your project or inquiry..." required="" rows="6"></textarea>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <button class="bg-action-yellow text-on-primary-fixed px-8 py-3 rounded font-label-lg text-label-lg font-bold hover:bg-[#E48900] transition-all duration-300 shadow-sm flex items-center gap-2" type="submit">
+                                Send Message
+                                <span class="material-symbols-outlined text-[18px]">send</span>
+                            </button>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Average response time: &lt; 24 hours</p>
+                        </div>
+                    </form>
+                </div>
+                <!-- Right Column: Contact Details -->
+                <div class="md:col-span-5 space-y-gutter">
+                    <!-- Map Card -->
+                    <div class="bg-white border border-outline-variant/30 rounded overflow-hidden shadow-sm">
+                        <div class="w-full h-48 bg-surface-container relative">
+                            <div class="absolute inset-0 grayscale contrast-125 opacity-40 bg-cover bg-center" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcrqxaMxoKNTLdCPewWi5TOxiYzt0iZ-cgtIccp9XbaIDqcbx1lZmGfxLa47oEZW0Ar2bHmtaTBHevC50c0WdICjya9jEuYjLqpBZrcAIfrV4HZL2Y4kUSHk1RvvPW5dlvjUym7JKFN77WnfHjvmhH9OVwVV5F500J8UW85iwD7LZWzn1cGwFQm8JcwX_5BdCl4ns8T3rNG9VngL4aaY90r0c6jEL5XTgmQICHHGxDnuc0VGPAmlCJ')"></div>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="bg-action-yellow p-2 rounded-full shadow-lg">
+                                    <span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">location_on</span>
+                                </div>
+                            </div>
+                            <div class="absolute bottom-3 left-3 bg-white/90 backdrop-blur-sm px-3 py-1 rounded border border-outline-variant/20">
+                                <p class="font-label-sm text-label-sm font-bold text-primary">Global HQ: Seattle, WA</p>
+                            </div>
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <div>
+                                <h3 class="font-label-lg text-label-lg font-bold uppercase tracking-wider text-on-surface-variant mb-1">Corporate Office</h3>
+                                <p class="font-body-md text-body-md">1200 6th Ave, Suite 1000<br/>Seattle, WA 98101, USA</p>
+                            </div>
+                            <div class="flex items-center gap-2 text-secondary font-label-lg">
+                                <span class="material-symbols-outlined">call</span>
+                                <span>+1 (888) STRATOS</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Hours & Support Card -->
+                    <div class="bg-primary text-white border border-primary-container rounded shadow-sm p-6 space-y-6">
+                        <div>
+                            <h3 class="font-label-lg text-label-lg font-bold uppercase tracking-wider text-on-primary-container mb-3">Business Hours</h3>
+                            <div class="space-y-2">
+                                <div class="flex justify-between font-body-md">
+                                    <span class="text-on-primary-container">Mon — Fri</span>
+                                    <span>08:00 AM – 06:00 PM PST</span>
+                                </div>
+                                <div class="flex justify-between font-body-md">
+                                    <span class="text-on-primary-container">Saturday</span>
+                                    <span>10:00 AM – 02:00 PM PST</span>
+                                </div>
+                                <div class="flex justify-between font-body-md">
+                                    <span class="text-on-primary-container">Sunday</span>
+                                    <span class="text-action-yellow">Closed</span>
+                                </div>
+                            </div>
+                        </div>
+                        <hr class="border-outline-variant/20"/>
+                        <div>
+                            <h3 class="font-label-lg text-label-lg font-bold uppercase tracking-wider text-on-primary-container mb-3">Quick Support</h3>
+                            <div class="grid grid-cols-1 gap-3">
+                                <a class="flex items-center gap-3 p-3 bg-white/5 rounded hover:bg-white/10 transition-colors group" href="book.html">
+                                    <span class="material-symbols-outlined text-action-yellow">help_center</span>
+                                    <div class="flex-1">
+                                        <p class="font-label-lg text-label-lg">Book Consultation</p>
+                                        <p class="font-label-sm text-label-sm text-on-primary-container">Schedule 1-on-1 advisor call</p>
+                                    </div>
+                                    <span class="material-symbols-outlined text-on-primary-container group-hover:translate-x-1 transition-transform">chevron_right</span>
+                                </a>
+                                <a class="flex items-center gap-3 p-3 bg-white/5 rounded hover:bg-white/10 transition-colors group" href="#">
+                                    <span class="material-symbols-outlined text-action-yellow">chat</span>
+                                    <div class="flex-1">
+                                        <p class="font-label-lg text-label-lg">Live Chat</p>
+                                        <p class="font-label-sm text-label-sm text-on-primary-container">Available M-F for clients</p>
+                                    </div>
+                                    <span class="material-symbols-outlined text-on-primary-container group-hover:translate-x-1 transition-transform">chevron_right</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <section class="mt-stack-lg max-w-4xl mx-auto">
+                <h2 class="font-headline-lg text-headline-lg mb-gutter text-center">Common Questions</h2>
+                <div class="space-y-4">
+                    <!-- Question 1 -->
+                    <div class="bg-white border border-outline-variant/30 rounded overflow-hidden">
+                        <button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface transition-colors" onclick="toggleAccordion(1)">
+                            <span class="font-label-lg text-body-lg font-bold">What is your typical project timeline?</span>
+                            <span class="material-symbols-outlined transition-transform duration-300" id="icon-1">expand_more</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface/50" id="content-1">
+                            <div class="p-6 pt-0 font-body-md text-on-surface-variant">
+                                Timelines vary depending on scope, but a standard design-to-deployment cycle typically ranges from 8 to 14 weeks. We provide detailed milestone charts during our initial discovery phase.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Question 2 -->
+                    <div class="bg-white border border-outline-variant/30 rounded overflow-hidden">
+                        <button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface transition-colors" onclick="toggleAccordion(2)">
+                            <span class="font-label-lg text-body-lg font-bold">Do you offer ongoing support after launch?</span>
+                            <span class="material-symbols-outlined transition-transform duration-300" id="icon-2">expand_more</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface/50" id="content-2">
+                            <div class="p-6 pt-0 font-body-md text-on-surface-variant">
+                                Yes, we offer flexible post-launch support and maintenance retainers. This ensures your platform stays secure, performant, and continues to evolve with your business needs.
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Question 3 -->
+                    <div class="bg-white border border-outline-variant/30 rounded overflow-hidden">
+                        <button class="w-full flex justify-between items-center p-6 text-left hover:bg-surface transition-colors" onclick="toggleAccordion(3)">
+                            <span class="font-label-lg text-body-lg font-bold">What industries do you specialize in?</span>
+                            <span class="material-symbols-outlined transition-transform duration-300" id="icon-3">expand_more</span>
+                        </button>
+                        <div class="max-h-0 overflow-hidden transition-all duration-300 ease-in-out bg-surface/50" id="content-3">
+                            <div class="p-6 pt-0 font-body-md text-on-surface-variant">
+                                While we are industry-agnostic, we have deep expertise in FinTech, Logistics, B2B SaaS, and high-performance E-commerce environments.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-primary full-width border-t border-outline-variant/20 mt-stack-lg">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop py-stack-lg max-w-container-max mx-auto text-white">
+                <div class="md:col-span-4 space-y-6">
+                    <div class="font-display-lg-mobile text-display-lg-mobile font-bold text-action-yellow">DesignAgency</div>
+                    <p class="font-body-md text-body-md text-on-tertiary-container max-w-xs">Pioneering industrial-scale digital solutions for the global marketplace. Efficiency by design.</p>
+                </div>
+                <div class="md:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-gutter">
+                    <div class="space-y-4">
+                        <h4 class="font-label-lg text-label-lg text-white font-bold uppercase tracking-widest">Expertise</h4>
+                        <ul class="space-y-2">
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="service.html">Case Studies</a></li>
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="service.html">UI Architecture</a></li>
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="service.html">Strategic Design</a></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-label-lg text-label-lg text-white font-bold uppercase tracking-widest">Company</h4>
+                        <ul class="space-y-2">
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="index.html#services">About Us</a></li>
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="#">Privacy Policy</a></li>
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="#">Terms of Service</a></li>
+                        </ul>
+                    </div>
+                    <div class="space-y-4">
+                        <h4 class="font-label-lg text-label-lg text-white font-bold uppercase tracking-widest">Connect</h4>
+                        <ul class="space-y-2">
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="#">LinkedIn</a></li>
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="#">Twitter</a></li>
+                            <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white hover:underline transition-all" href="#">Dribbble</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="md:col-span-12 pt-stack-lg border-t border-outline-variant/10 mt-stack-md flex flex-col sm:flex-row justify-between gap-4">
+                    <p class="font-label-sm text-label-sm text-on-tertiary-container">© 2024 DesignAgency. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- ==========================================
+         MOBILE VERSION
+         ========================================== -->
+    <div class="block md:hidden">
+        <!-- TopAppBar -->
+        <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile h-14 bg-surface-dark">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-white cursor-pointer" data-icon="menu">menu</span>
+                <span class="text-headline-md font-headline-md font-extrabold text-white">DesignAgency</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-white" data-icon="shopping_cart">shopping_cart</span>
+            </div>
+        </header>
+
+        <main class="pt-20 pb-24">
+            <!-- Hero Section -->
+            <section class="max-w-container-max mx-auto px-margin-mobile mb-stack-lg">
+                <div class="relative overflow-hidden bg-surface-dark rounded-lg p-stack-lg flex flex-col items-center gap-stack-lg">
+                    <div class="flex-1 z-10 text-white">
+                        <h2 class="font-display-lg-mobile text-display-lg-mobile text-white mb-base">Let's build something <span class="text-action-yellow">extraordinary</span> together.</h2>
+                        <p class="font-body-lg text-body-lg text-on-primary-container">Have a project in mind or need technical support? Our team of specialists is ready to help you scale your digital presence.</p>
+                    </div>
+                    <div class="w-full h-48 rounded-lg overflow-hidden relative">
+                        <div class="absolute inset-0 bg-surface-mid opacity-40"></div>
+                        <img class="w-full h-full object-cover" data-alt="Office collaboration space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVVOBjoHzCYZ1NAZQQ3MSpLCjGA--0SPl1OdbUj85qadGGscngf6SDTZz1MydYMYx3Oc6P7our5K4N0RVzAIl_EQvdUq1i9xJboHJJ7gDvvelV_4n6GTQVs3DMRrHthIVRmVl73wx1UXdy7F7AGCpcdVdn1bqgS-5rdEHixZPaCIBykQO9-5M2zfVxQMc0MJ0P3xcDRYuh52KqnZ3z7xWEGFJoJ8VpQCTUwSyOqdhNbf-X0UY7RyXe"/>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Grid -->
+            <div class="max-w-container-max mx-auto px-margin-mobile flex flex-col gap-gutter">
+                <!-- Form Card -->
+                <div class="bg-white border border-outline-variant p-stack-lg rounded-lg shadow-sm">
+                    <h3 class="font-headline-lg text-headline-lg mb-stack-md">Send us a message</h3>
+                    <form class="space-y-stack-md" onsubmit="event.preventDefault(); alert('Message sent successfully!');">
+                        <div>
+                            <label class="block font-label-lg text-label-lg mb-2">Name</label>
+                            <input class="w-full bg-white border border-outline-variant rounded p-3 font-body-md form-input-focus" placeholder="Your Full Name" required="" type="text"/>
+                        </div>
+                        <div>
+                            <label class="block font-label-lg text-label-lg mb-2">Email</label>
+                            <input class="w-full bg-white border border-outline-variant rounded p-3 font-body-md form-input-focus" placeholder="Email Address" required="" type="email"/>
+                        </div>
+                        <div>
+                            <label class="block font-label-lg text-label-lg mb-2">Subject</label>
+                            <select class="w-full bg-white border border-outline-variant rounded p-3 font-body-md form-input-focus">
+                                <option>Project Inquiry</option>
+                                <option>Technical Support</option>
+                                <option>Billing</option>
+                                <option>Partnerships</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-label-lg text-label-lg mb-2">Message</label>
+                            <textarea class="w-full bg-white border border-outline-variant rounded p-3 font-body-md form-input-focus" placeholder="Tell us about your project..." required="" rows="5"></textarea>
+                        </div>
+                        <button class="bg-action-yellow text-primary font-bold px-8 py-3 rounded-lg hover:bg-[#E48900] transition-colors active:scale-95 w-full text-center" type="submit">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Support Links Grid -->
+                <div class="grid grid-cols-1 gap-gutter">
+                    <div class="bg-white border border-outline-variant p-stack-lg rounded-lg group hover:border-action-yellow transition-all">
+                        <span class="material-symbols-outlined text-action-yellow mb-base text-4xl" data-icon="support_agent">support_agent</span>
+                        <h4 class="font-headline-md text-headline-md mb-base">Book a Consultation</h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">Schedule a 1-on-1 discovery call with our advisors.</p>
+                        <a class="font-label-lg text-label-lg text-primary flex items-center gap-2 hover:underline font-bold" href="book.html">Book Call <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+                    </div>
+                    <div class="bg-white border border-outline-variant p-stack-lg rounded-lg group hover:border-action-yellow transition-all">
+                        <span class="material-symbols-outlined text-action-yellow mb-base text-4xl" data-icon="menu_book">menu_book</span>
+                        <h4 class="font-headline-md text-headline-md mb-base">Documentation</h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-stack-md">Explore our extensive API guides and design system docs.</p>
+                        <a class="font-label-lg text-label-lg text-primary flex items-center gap-2 hover:underline font-bold" href="#">Read Docs <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span></a>
+                    </div>
+                </div>
+
+                <!-- Location Card -->
+                <div class="bg-surface-dark text-white p-stack-lg rounded-lg shadow-lg">
+                    <h3 class="font-headline-md text-headline-md mb-stack-md flex items-center gap-base">
+                        <span class="material-symbols-outlined text-action-yellow" data-icon="location_on">location_on</span>
+                        Headquarters
+                    </h3>
+                    <div class="mb-stack-md rounded-lg overflow-hidden h-40">
+                        <img class="w-full h-full object-cover" data-alt="New York Map Office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeb9IAxh9tP66clJTHmQxGY6yqq023Ps5nDcidC5FBLbunCkN67pnU8Py069iuDX-fHM7SdvB9vNfvFKkM3IDisJwp2tWgW_mS63_flG6QwWUM3Hsxm9g62Ph3tsyyA3FRwWp0lV4PWeSNo7kKN1ZSD6Z-55_2WoHhSyiKGdcFBDuVvwg8xjqu0I3FgoUyxXe6rbicXPnXjBO-XkrEz8msDY1xfL547jY7dYGYUGldhiXIjoY777BD"/>
+                    </div>
+                    <div class="space-y-stack-sm text-white">
+                        <p class="font-body-md text-body-md">123 Design Tower, Suite 500</p>
+                        <p class="font-body-md text-body-md">Silicon Alley, New York, NY 10010</p>
+                        <p class="font-body-md text-body-md mt-4 flex items-center gap-base">
+                            <span class="material-symbols-outlined text-on-tertiary-container" data-icon="call">call</span>
+                            +1 (800) DESIGN-HQ
+                        </p>
+                        <p class="font-body-md text-body-md flex items-center gap-base">
+                            <span class="material-symbols-outlined text-on-tertiary-container" data-icon="mail">mail</span>
+                            hello@designagency.com
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Hours Card -->
+                <div class="bg-white border border-outline-variant p-stack-lg rounded-lg">
+                    <h3 class="font-headline-md text-headline-md mb-stack-md">Business Hours</h3>
+                    <ul class="space-y-2">
+                        <li class="flex justify-between font-body-md text-body-md border-b border-surface-container pb-2">
+                            <span>Mon - Fri</span>
+                            <span class="font-bold">9 AM - 6 PM EST</span>
+                        </li>
+                        <li class="flex justify-between font-body-md text-body-md border-b border-surface-container pb-2">
+                            <span>Saturday</span>
+                            <span class="font-bold">10 AM - 2 PM EST</span>
+                        </li>
+                        <li class="flex justify-between font-body-md text-body-md pt-1">
+                            <span>Sunday</span>
+                            <span class="text-error font-bold">Closed</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <section class="max-w-container-max mx-auto px-margin-mobile mt-stack-lg mb-8">
+                <div class="bg-surface-container-low p-stack-lg rounded-lg border border-outline-variant">
+                    <div class="text-center mb-stack-lg">
+                        <h2 class="font-headline-lg text-headline-lg">Common Questions</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Find answers to frequently asked questions about our process and pricing.</p>
+                    </div>
+                    <div class="max-w-3xl mx-auto space-y-base">
+                        <!-- FAQ Item 1 -->
+                        <details class="group bg-white border border-outline-variant rounded overflow-hidden">
+                            <summary class="flex justify-between items-center p-4 cursor-pointer font-bold text-body-md hover:bg-surface-container-high transition-colors list-none">
+                                How long does a typical UI/UX project take?
+                                <span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+                            </summary>
+                            <div class="p-4 pt-0 text-on-surface-variant font-body-md">
+                                Typical projects range from 4 to 12 weeks depending on complexity. A basic landing page takes around 2-3 weeks, while a full SaaS platform requires more extensive research and testing phases.
+                            </div>
+                        </details>
+                        <!-- FAQ Item 2 -->
+                        <details class="group bg-white border border-outline-variant rounded overflow-hidden">
+                            <summary class="flex justify-between items-center p-4 cursor-pointer font-bold text-body-md hover:bg-surface-container-high transition-colors list-none">
+                                Do you offer custom branding packages?
+                                <span class="material-symbols-outlined transition-transform group-open:rotate-180" data-icon="expand_more">expand_more</span>
+                            </summary>
+                            <div class="p-4 pt-0 text-on-surface-variant font-body-md">
+                                Yes, we provide full branding services including logo design, typography systems, color palettes, and brand voice guidelines to ensure consistency across all touchpoints.
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- BottomNavBar for Mobile -->
+        <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 pb-safe bg-surface-mid border-t border-outline-variant shadow-lg md:hidden">
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="index.html">
+                <span class="material-symbols-outlined" data-icon="home">home</span>
+                <span class="font-label-sm text-label-sm">Home</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="service.html">
+                <span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+                <span class="font-label-sm text-label-sm">Services</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="case_study.html">
+                <span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                <span class="font-label-sm text-label-sm">Portfolio</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-action-yellow font-bold active:scale-95 transition-transform" href="contact.html">
+                <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                <span class="font-label-sm text-label-sm">Contact</span>
+            </a>
+        </nav>
+
+        <!-- Footer -->
+        <footer class="w-full py-stack-lg px-margin-mobile flex flex-col items-center gap-base bg-surface-mid text-white">
+            <div class="text-white font-bold text-headline-md mb-2">DesignAgency</div>
+            <div class="flex flex-wrap justify-center gap-4 mb-4 text-on-tertiary-container font-label-sm">
+                <a class="hover:text-action-yellow transition-colors" href="#">Privacy Policy</a>
+                <a class="hover:text-action-yellow transition-colors" href="#">Terms of Service</a>
+                <a class="hover:text-action-yellow transition-colors" href="contact.html">Contact Us</a>
+            </div>
+            <div class="text-white font-label-sm text-label-sm opacity-60">© 2024 DesignAgency. All rights reserved.</div>
+        </footer>
+    </div>
+
+    <!-- Navigation Drawer for mobile/tablet menus -->
+    <div class="fixed inset-0 bg-black/50 z-[100] hidden transition-opacity duration-300" id="drawer">
+        <div class="fixed inset-y-0 left-0 z-[60] overflow-y-auto bg-surface-container-lowest w-4/5 max-w-sm h-full shadow-2xl transition-transform duration-300 -translate-x-full" id="drawerContent">
+            <div class="p-stack-lg bg-surface-variant flex items-center gap-stack-md">
+                <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white" data-icon="person">person</span>
+                </div>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary">Hello, Sign In</h3>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Manage Projects</p>
+                </div>
+            </div>
+            <nav class="p-stack-md flex flex-col gap-1">
+                <a class="flex items-center gap-stack-md p-stack-md bg-surface-variant text-primary font-bold rounded" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="palette">palette</span> UI/UX Design
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> E-commerce
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="token">token</span> Branding
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="trending_up">trending_up</span> SEO Strategy
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="book.html">
+                    <span class="material-symbols-outlined" data-icon="support_agent">support_agent</span> Consultation
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Simple Interaction Logic for Nav Drawer
+        const menuBtns = document.querySelectorAll('[data-icon="menu"]');
+        const drawer = document.getElementById('drawer');
+        const drawerContent = document.getElementById('drawerContent');
+
+        function toggleDrawer() {
+            if (drawer.classList.contains('hidden')) {
+                drawer.classList.remove('hidden');
+                setTimeout(() => {
+                    drawerContent.classList.remove('-translate-x-full');
+                }, 10);
+            } else {
+                drawerContent.classList.add('-translate-x-full');
+                setTimeout(() => {
+                    drawer.classList.add('hidden');
+                }, 300);
+            }
+        }
+
+        menuBtns.forEach(btn => {
+            btn.addEventListener('click', toggleDrawer);
+        });
+
+        drawer.addEventListener('click', (e) => {
+            if (e.target === drawer) toggleDrawer();
+        });
+
+        // Accordion Toggle for FAQs
+        function toggleAccordion(id) {
+            const content = document.getElementById(`content-${id}`);
+            const icon = document.getElementById(`icon-${id}`);
+            if (!content || !icon) return;
+            const isOpen = content.style.maxHeight && content.style.maxHeight !== '0px';
+
+            // Close all first
+            document.querySelectorAll('[id^="content-"]').forEach(el => {
+                el.style.maxHeight = '0px';
+            });
+            document.querySelectorAll('[id^="icon-"]').forEach(el => {
+                el.style.transform = 'rotate(0deg)';
+            });
+
+            if (!isOpen) {
+                content.style.maxHeight = content.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{
+  "name": "stitch-web-app",
+  "version": "1.0.0",
+  "description": "Converted Stitch website",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js"
+  }
+}

@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Custom Web Design Service | DesignAgency</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f7fafa",
+                        "white": "#FFFFFF",
+                        "surface-container": "#ebeeee",
+                        "background": "#f7fafa",
+                        "primary": "#0e1a28",
+                        "surface-mid": "#232F3E",
+                        "on-surface-variant": "#44474c",
+                        "on-background": "#181c1d",
+                        "secondary-container": "#fe9800",
+                        "surface": "#f7fafa",
+                        "outline-variant": "#c5c6cc",
+                        "surface-container-high": "#e6e9e9",
+                        "secondary-fixed-dim": "#ffb86f",
+                        "inverse-primary": "#bbc7db",
+                        "tertiary-fixed-dim": "#c1c7d2",
+                        "on-secondary-container": "#643900",
+                        "on-secondary-fixed": "#2c1600",
+                        "inverse-surface": "#2d3131",
+                        "tertiary-container": "#292f38",
+                        "primary-container": "#232f3e",
+                        "tertiary": "#141a22",
+                        "secondary": "#8a5100",
+                        "primary-fixed-dim": "#bbc7db",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#535f70",
+                        "surface-variant": "#e0e3e3",
+                        "on-tertiary-fixed-variant": "#414750",
+                        "outline": "#75777c",
+                        "on-primary-container": "#8a97a9",
+                        "on-tertiary-fixed": "#161c24",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#9196a1",
+                        "action-yellow": "#FF9900",
+                        "surface-container-low": "#f1f4f4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#3c4858",
+                        "background-gray": "#EAEDED",
+                        "surface-dark": "#131921",
+                        "inverse-on-surface": "#eef1f1",
+                        "surface-container-highest": "#e0e3e3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-surface": "#181c1d",
+                        "tertiary-fixed": "#dde3ee",
+                        "primary-fixed": "#d7e3f7",
+                        "surface-dim": "#d7dbdb",
+                        "on-primary-fixed": "#101c2b",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #EAEDED; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .service-card:hover { border-color: #FF9900; }
+        .nav-link-active { color: #FF9900; }
+        .mega-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+        .bento-tall { grid-row: span 2; }
+        .bento-wide { grid-column: span 2; }
+        .hero-gradient { background: linear-gradient(180deg, #131921 0%, #232F3E 100%); }
+        .service-card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .shadow-amazon { box-shadow: 0 1px 1px 0 rgba(0,0,0,.1); }
+    </style>
+</head>
+<body class="text-on-surface">
+
+    <!-- ==========================================
+         DESKTOP / TABLET VERSION
+         ========================================== -->
+    <div class="hidden md:block">
+        <!-- TopNavBar -->
+        <header class="bg-surface-dark sticky top-0 left-0 w-full z-50 shadow-sm">
+            <nav class="flex justify-between items-center w-full px-margin-desktop py-base max-w-container-max mx-auto h-16">
+                <div class="flex items-center gap-gutter">
+                    <a href="index.html" class="font-display-lg text-display-lg font-extrabold text-white tracking-tight">DesignAgency</a>
+                    <div class="hidden md:flex gap-6 items-center">
+                        <a class="text-action-yellow border-b-2 border-action-yellow pb-1 font-label-lg text-label-lg" href="service.html">Services</a>
+                        <a class="text-white/80 hover:text-white transition-colors duration-200 font-label-lg text-label-lg" href="case_study.html">Portfolio</a>
+                        <a class="text-white/80 hover:text-white transition-colors duration-200 font-label-lg text-label-lg" href="index.html#services">Studio</a>
+                        <a class="text-white/80 hover:text-white transition-colors duration-200 font-label-lg text-label-lg" href="index.html#portfolio">Insights</a>
+                        <a class="text-white/80 hover:text-white transition-colors duration-200 font-label-lg text-label-lg" href="contact.html">Careers</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="contact.html" class="bg-white/5 hover:bg-white/10 text-white font-label-lg text-label-lg px-6 py-2 border border-white/20 transition-all inline-block text-center">Contact</a>
+                    <a href="book.html" class="bg-action-yellow hover:bg-[#E48900] text-surface-dark font-label-lg text-label-lg px-6 py-2 font-bold transition-all active:scale-95 inline-block text-center">Start a Project</a>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Hero Section -->
+            <section class="relative bg-surface-dark pt-24 pb-32 overflow-hidden">
+                <div class="relative z-10 max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+                    <div class="md:col-span-7">
+                        <div class="inline-flex items-center px-3 py-1 bg-action-yellow/10 border border-action-yellow/20 text-action-yellow rounded-full mb-6">
+                            <span class="material-symbols-outlined text-[16px] mr-2">verified</span>
+                            <span class="font-label-sm text-label-sm uppercase tracking-wider">Premium Web Solutions</span>
+                        </div>
+                        <h1 class="font-display-lg text-display-lg text-white mb-6">High-Performance <span class="text-action-yellow">Custom Web Design</span> for Industrial Scale.</h1>
+                        <p class="font-body-lg text-body-lg text-on-primary-container max-w-xl mb-10">We engineer digital storefronts that combine aesthetic precision with rigorous operational performance. Built for conversion, optimized for speed, and designed for reliability.</p>
+                        <div class="flex gap-4">
+                            <a href="book.html" class="bg-action-yellow hover:bg-[#E48900] text-surface-dark font-headline-md text-headline-md px-10 py-4 font-bold flex items-center gap-3 transition-all inline-block text-center">
+                                Start Project <span class="material-symbols-outlined">arrow_forward</span>
+                            </a>
+                            <a href="case_study.html" class="bg-transparent border border-outline-variant/30 text-white hover:bg-white/5 px-10 py-4 font-headline-md text-headline-md transition-all inline-block text-center">
+                                View Portfolio
+                            </a>
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 relative">
+                        <div class="aspect-square bg-surface-mid/50 border border-outline-variant/20 overflow-hidden relative shadow-2xl">
+                            <img class="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-700" data-alt="Workspace Dual Monitors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOl0M7ebau6vmBRUVhxVAmhDp-Rme71KRTqa8Xb9wBRg6Fyhp2Kk5wDfXCLmFIrCfc4EB1OuoqBedKY5I75EH9QaYDCYsCJKs_XtKtnRs592V70sXPJqmGvmOi6LsndhbI_50k5nmneshigTX_mjQBEWFAqE-bsfgldS41JnlUr1uuG81hbNVjfjroWItc8roCzLOH0ucmk0o6SoVrO5dM-u6DsXOTlGfelot-HOspz9wle9XYZQjd"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Feature Bento Grid -->
+            <section class="py-stack-lg max-w-container-max mx-auto px-margin-desktop">
+                <div class="flex justify-between items-end mb-12">
+                    <div>
+                        <h2 class="font-headline-lg text-headline-lg text-surface-dark mb-2">Service Capabilities</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant max-w-md">Our technical foundation ensures your business stays competitive and secure.</p>
+                    </div>
+                    <div class="h-px bg-outline-variant/30 flex-grow mx-gutter mb-4 hidden md:block"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+                    <div class="md:col-span-8 bg-white border border-outline-variant p-stack-lg group hover:shadow-md transition-all">
+                        <div class="flex justify-between items-start mb-16">
+                            <span class="material-symbols-outlined text-action-yellow text-5xl">responsive_layout</span>
+                            <span class="text-outline-variant/20 font-display-lg text-display-lg">01</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-4 group-hover:text-action-yellow transition-colors">Responsive Architecture</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Liquid layouts that adapt perfectly to every viewport, from mobile handhelds to 8K boardroom displays. We prioritize the mobile-first paradigm without sacrificing desktop complexity.</p>
+                    </div>
+                    <div class="md:col-span-4 bg-white border border-outline-variant p-stack-lg group hover:shadow-md transition-all">
+                        <div class="flex justify-between items-start mb-16">
+                            <span class="material-symbols-outlined text-action-yellow text-5xl">search_check</span>
+                            <span class="text-outline-variant/20 font-display-lg text-display-lg">02</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-4 group-hover:text-action-yellow transition-colors">Strategic SEO</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">Built-in semantic HTML and schema markup that makes your site instantly recognizable to search engines.</p>
+                    </div>
+                    <div class="md:col-span-4 bg-surface-dark p-stack-lg group hover:shadow-md transition-all text-white">
+                        <div class="flex justify-between items-start mb-16">
+                            <span class="material-symbols-outlined text-action-yellow text-5xl">bolt</span>
+                            <span class="text-outline-variant/20 font-display-lg text-display-lg">03</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-4 group-hover:text-action-yellow transition-colors">Ultra Performance</h3>
+                        <p class="font-body-md text-body-md text-on-primary-container">Sub-second load times and optimized assets ensuring your customers never wait. Core Web Vitals are our benchmark.</p>
+                    </div>
+                    <div class="md:col-span-8 bg-white border border-outline-variant p-stack-lg group hover:shadow-md transition-all">
+                        <div class="flex justify-between items-start mb-16">
+                            <span class="material-symbols-outlined text-action-yellow text-5xl">security</span>
+                            <span class="text-outline-variant/20 font-display-lg text-display-lg">04</span>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                            <div>
+                                <h3 class="font-headline-md text-headline-md mb-4 group-hover:text-action-yellow transition-colors">Enterprise Security</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Encrypted transactions, hardened codebases, and continuous monitoring to protect your digital assets.</p>
+                            </div>
+                            <div class="bg-background-gray/50 p-6 flex flex-col justify-center border-l-4 border-action-yellow">
+                                <p class="font-label-lg text-label-lg italic">"Stratos handled our 1M+ user migration with zero downtime. Their security protocols are world-class."</p>
+                                <span class="font-label-sm text-label-sm mt-4 text-secondary">— CTO, Global Logistics</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Process Section -->
+            <section class="py-stack-lg bg-surface-mid text-white">
+                <div class="max-w-container-max mx-auto px-margin-desktop">
+                    <div class="text-center mb-16">
+                        <h2 class="font-headline-lg text-headline-lg mb-4">Our Engineering Process</h2>
+                        <p class="font-body-md text-body-md text-on-primary-container max-w-2xl mx-auto">A transparent, stage-gate methodology designed to deliver precision at every milestone.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter relative">
+                        <!-- Process Step 1 -->
+                        <div class="relative z-10 flex flex-col items-center text-center group">
+                            <div class="w-16 h-16 rounded-full bg-primary border-4 border-action-yellow flex items-center justify-center mb-8 relative transition-transform group-hover:scale-110">
+                                <span class="material-symbols-outlined text-action-yellow">lightbulb</span>
+                            </div>
+                            <h4 class="font-headline-md text-headline-md mb-4">Discovery</h4>
+                            <p class="font-body-md text-body-md text-on-primary-container px-4">Defining objectives, user personas, and technical requirements through deep analysis.</p>
+                        </div>
+                        <!-- Process Step 2 -->
+                        <div class="relative z-10 flex flex-col items-center text-center group">
+                            <div class="w-16 h-16 rounded-full bg-primary border-4 border-white/20 flex items-center justify-center mb-8 relative group-hover:border-action-yellow transition-all">
+                                <span class="material-symbols-outlined text-white/50 group-hover:text-action-yellow transition-colors">draw</span>
+                            </div>
+                            <h4 class="font-headline-md text-headline-md mb-4">Design</h4>
+                            <p class="font-body-md text-body-md text-on-primary-container px-4">Architecting visual systems and interactive prototypes for stakeholder validation.</p>
+                        </div>
+                        <!-- Process Step 3 -->
+                        <div class="relative z-10 flex flex-col items-center text-center group">
+                            <div class="w-16 h-16 rounded-full bg-primary border-4 border-white/20 flex items-center justify-center mb-8 relative group-hover:border-action-yellow transition-all">
+                                <span class="material-symbols-outlined text-white/50 group-hover:text-action-yellow transition-colors">code</span>
+                            </div>
+                            <h4 class="font-headline-md text-headline-md mb-4">Development</h4>
+                            <p class="font-body-md text-body-md text-on-primary-container px-4">Translating designs into clean, scalable, and high-performance production code.</p>
+                        </div>
+                        <!-- Process Step 4 -->
+                        <div class="relative z-10 flex flex-col items-center text-center group">
+                            <div class="w-16 h-16 rounded-full bg-primary border-4 border-white/20 flex items-center justify-center mb-8 relative group-hover:border-action-yellow transition-all">
+                                <span class="material-symbols-outlined text-white/50 group-hover:text-action-yellow transition-colors">rocket_launch</span>
+                            </div>
+                            <h4 class="font-headline-md text-headline-md mb-4">Launch</h4>
+                            <p class="font-body-md text-body-md text-on-primary-container px-4">Testing, optimization, and deployment to a hardened production environment.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Comparison Table -->
+            <section class="py-stack-lg max-w-container-max mx-auto px-margin-desktop">
+                <div class="text-center mb-16">
+                    <h2 class="font-headline-lg text-headline-lg text-surface-dark mb-4">Service Tiers</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Select the investment level that aligns with your operational complexity.</p>
+                </div>
+                <div class="bg-white border border-outline-variant overflow-hidden shadow-sm">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-surface-dark text-white">
+                                <th class="p-stack-md font-headline-md text-headline-md border-r border-white/10 w-1/4">Features</th>
+                                <th class="p-stack-md text-center border-r border-white/10">
+                                    <span class="font-label-sm text-label-sm uppercase text-on-primary-container block mb-2">Basic</span>
+                                    <span class="font-headline-md text-headline-md block">$4,999</span>
+                                    <span class="font-body-md text-body-md text-on-primary-container block font-normal">Starting at</span>
+                                </th>
+                                <th class="p-stack-md text-center border-r border-white/10 relative">
+                                    <div class="absolute top-0 inset-x-0 h-1 bg-action-yellow"></div>
+                                    <span class="font-label-sm text-label-sm uppercase text-action-yellow block mb-2">Professional</span>
+                                    <span class="font-headline-md text-headline-md block">$12,499</span>
+                                    <span class="font-body-md text-body-md text-on-primary-container block font-normal">Starting at</span>
+                                </th>
+                                <th class="p-stack-md text-center">
+                                    <span class="font-label-sm text-label-sm uppercase text-on-primary-container block mb-2">Enterprise</span>
+                                    <span class="font-headline-md text-headline-md block">Custom</span>
+                                    <span class="font-body-md text-body-md text-on-primary-container block font-normal">Inquire for quote</span>
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody class="font-body-md text-body-md">
+                            <tr class="border-b border-outline-variant hover:bg-background-gray/30 transition-colors">
+                                <td class="p-stack-md font-bold text-surface-dark border-r border-outline-variant">Custom Design Concept</td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                            </tr>
+                            <tr class="border-b border-outline-variant hover:bg-background-gray/30 transition-colors">
+                                <td class="p-stack-md font-bold text-surface-dark border-r border-outline-variant">CMS Integration</td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                            </tr>
+                            <tr class="border-b border-outline-variant hover:bg-background-gray/30 transition-colors">
+                                <td class="p-stack-md font-bold text-surface-dark border-r border-outline-variant">Responsive Layout</td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                            </tr>
+                            <tr class="border-b border-outline-variant hover:bg-background-gray/30 transition-colors">
+                                <td class="p-stack-md font-bold text-surface-dark border-r border-outline-variant">SEO Foundations</td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                            </tr>
+                            <tr class="border-b border-outline-variant hover:bg-background-gray/30 transition-colors">
+                                <td class="p-stack-md font-bold text-surface-dark border-r border-outline-variant">Ecommerce Capability</td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-outline-variant">remove</span></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                                <td class="p-stack-md text-center"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                            </tr>
+                            <tr class="border-b border-outline-variant hover:bg-background-gray/30 transition-colors">
+                                <td class="p-stack-md font-bold text-surface-dark border-r border-outline-variant">Custom API Connections</td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-outline-variant">remove</span></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant"><span class="material-symbols-outlined text-outline-variant">remove</span></td>
+                                <td class="p-stack-md text-center"><span class="material-symbols-outlined text-secondary">check_circle</span></td>
+                            </tr>
+                            <tr>
+                                <td class="p-stack-md border-r border-outline-variant"></td>
+                                <td class="p-stack-md text-center border-r border-outline-variant">
+                                    <a href="book.html" class="w-full bg-white border border-outline-variant hover:bg-background-gray font-label-lg text-label-lg py-2 transition-all block text-center">Choose Basic</a>
+                                </td>
+                                <td class="p-stack-md text-center border-r border-outline-variant">
+                                    <a href="book.html" class="w-full bg-action-yellow text-surface-dark font-label-lg text-label-lg py-2 font-bold transition-all block text-center">Choose Professional</a>
+                                </td>
+                                <td class="p-stack-md text-center">
+                                    <a href="contact.html" class="w-full bg-surface-dark text-white font-label-lg text-label-lg py-2 font-bold transition-all block text-center">Contact Sales</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- CTA Section -->
+            <section class="py-24 bg-action-yellow">
+                <div class="max-w-container-max mx-auto px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-stack-lg">
+                    <div class="text-center md:text-left">
+                        <h2 class="font-display-lg text-display-lg text-surface-dark mb-4">Ready to scale your digital presence?</h2>
+                        <p class="font-headline-md text-headline-md text-surface-dark/80">Our consultants are ready to discuss your custom roadmap.</p>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="book.html" class="bg-surface-dark text-white font-headline-md text-headline-md px-10 py-5 font-bold hover:bg-primary transition-all inline-block text-center">Start My Project</a>
+                        <a href="contact.html" class="bg-white/20 border-2 border-surface-dark/20 text-surface-dark font-headline-md text-headline-md px-10 py-5 font-bold hover:bg-white/40 transition-all inline-block text-center">Request Demo</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-primary py-stack-lg text-white">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop py-stack-lg max-w-container-max mx-auto">
+                <div class="md:col-span-4">
+                    <span class="font-display-lg-mobile text-display-lg-mobile font-bold text-action-yellow block mb-6">DesignAgency</span>
+                    <p class="font-body-md text-body-md text-on-primary-container max-w-xs mb-8">Building the future of digital infrastructure through high-performance web design and strategic engineering.</p>
+                    <div class="flex gap-4">
+                        <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">public</span></a>
+                        <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">language</span></a>
+                        <a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[18px]">share</span></a>
+                    </div>
+                </div>
+                <div class="md:col-span-2">
+                    <h5 class="font-label-lg text-label-lg font-bold mb-6 text-white">Expertise</h5>
+                    <ul class="flex flex-col gap-4 font-body-md text-body-md text-on-primary-container">
+                        <li><a class="hover:text-white transition-colors" href="service.html">Web Design</a></li>
+                        <li><a class="hover:text-white transition-colors" href="service.html">Mobile Apps</a></li>
+                        <li><a class="hover:text-white transition-colors" href="service.html">Brand Identity</a></li>
+                        <li><a class="hover:text-white transition-colors" href="service.html">UI/UX Audit</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-2">
+                    <h5 class="font-label-lg text-label-lg font-bold mb-6 text-white">Case Studies</h5>
+                    <ul class="flex flex-col gap-4 font-body-md text-body-md text-on-primary-container">
+                        <li><a class="hover:text-white transition-colors" href="case_study.html">Fintech Pro</a></li>
+                        <li><a class="hover:text-white transition-colors" href="case_study.html">Industrial Corp</a></li>
+                        <li><a class="hover:text-white transition-colors" href="case_study.html">Global Logistics</a></li>
+                        <li><a class="hover:text-white transition-colors" href="case_study.html">Retail Engine</a></li>
+                    </ul>
+                </div>
+                <div class="md:col-span-4">
+                    <h5 class="font-label-lg text-label-lg font-bold mb-6 text-white">Stay Informed</h5>
+                    <p class="font-body-md text-body-md text-on-primary-container mb-6">Subscribe for monthly insights on web performance and industry trends.</p>
+                    <div class="flex gap-2">
+                        <input class="bg-surface-mid border border-white/10 text-white p-3 flex-grow focus:border-action-yellow focus:ring-0 transition-all" placeholder="Email address" type="email"/>
+                        <button class="bg-action-yellow text-surface-dark px-4 font-bold font-label-lg text-label-lg">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-container-max mx-auto px-margin-desktop pt-stack-lg border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-4 text-on-tertiary-container font-label-sm text-label-sm">
+                <p>© 2024 DesignAgency. All rights reserved.</p>
+                <div class="flex gap-8">
+                    <a class="hover:text-white transition-colors hover:underline" href="#">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors hover:underline" href="#">Terms of Service</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- ==========================================
+         MOBILE VERSION
+         ========================================== -->
+    <div class="block md:hidden">
+        <!-- TopAppBar -->
+        <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile h-14 bg-surface-dark">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-white cursor-pointer" data-icon="menu">menu</span>
+                <span class="text-headline-md font-headline-md font-extrabold text-white">DesignAgency</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-white" data-icon="shopping_cart">shopping_cart</span>
+            </div>
+        </header>
+
+        <main class="mt-14 pb-20">
+            <!-- Hero Section -->
+            <section class="relative bg-surface-mid py-16 overflow-hidden">
+                <div class="container mx-auto px-margin-mobile relative z-10">
+                    <div class="space-y-stack-md">
+                        <div class="inline-block bg-action-yellow text-primary px-3 py-1 rounded text-label-sm font-bold tracking-wider">PREMIUM SERVICE</div>
+                        <h1 class="text-white font-display-lg-mobile leading-tight">Custom Web Design</h1>
+                        <p class="text-on-tertiary-container font-body-lg text-body-lg">
+                            Transform your digital presence with a bespoke website tailored to your brand identity. We combine conversion-focused aesthetics with high-performance engineering to drive results for your business.
+                        </p>
+                        <div class="flex flex-col gap-4 pt-4">
+                            <a href="book.html" class="bg-action-yellow text-primary px-8 py-3 rounded font-bold text-label-lg shadow-sm hover:bg-[#E48900] active:scale-95 transition-all text-center block">Start My Project</a>
+                            <a href="case_study.html" class="bg-transparent border border-outline-variant text-white px-8 py-3 rounded font-bold text-label-lg hover:bg-white/10 transition-all text-center block">View Portfolio</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative Element -->
+                <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-primary rounded-full blur-3xl opacity-30"></div>
+            </section>
+
+            <!-- Key Features Section -->
+            <section class="py-16 bg-background-gray">
+                <div class="container mx-auto px-margin-mobile">
+                    <div class="text-center mb-12">
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-2">Engineered for Success</h2>
+                        <div class="w-16 h-1 bg-action-yellow mx-auto"></div>
+                    </div>
+                    <div class="space-y-6">
+                        <!-- Feature Card 1 -->
+                        <div class="bg-white p-stack-lg border border-outline-variant rounded shadow-sm">
+                            <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary text-3xl" data-icon="devices">devices</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-4">Responsive Design</h3>
+                            <p class="text-on-surface-variant font-body-md text-body-md">
+                                Seamless experiences across all devices. We ensure your site looks and functions perfectly on desktops, tablets, and smartphones.
+                            </p>
+                        </div>
+                        <!-- Feature Card 2 -->
+                        <div class="bg-white p-stack-lg border border-outline-variant rounded shadow-sm">
+                            <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary text-3xl" data-icon="trending_up">trending_up</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-4">SEO Optimized</h3>
+                            <p class="text-on-surface-variant font-body-md text-body-md">
+                                Built with search engines in mind. From semantic HTML to lightning-fast load times, we help you climb the search results.
+                            </p>
+                        </div>
+                        <!-- Feature Card 3 -->
+                        <div class="bg-white p-stack-lg border border-outline-variant rounded shadow-sm">
+                            <div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-6">
+                                <span class="material-symbols-outlined text-primary text-3xl" data-icon="bolt">bolt</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-4">High Performance</h3>
+                            <p class="text-on-surface-variant font-body-md text-body-md">
+                                Speed is a feature. We optimize every image and line of code to ensure your visitors never have to wait for your content.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Our Process Section -->
+            <section class="py-16 bg-surface-bright border-y border-outline-variant">
+                <div class="container mx-auto px-margin-mobile">
+                    <div class="text-center mb-12">
+                        <h2 class="font-headline-lg text-headline-lg text-primary">Our Strategic Process</h2>
+                        <p class="text-on-surface-variant mt-2">How we bring your vision to life, step by step.</p>
+                    </div>
+                    <div class="space-y-8">
+                        <!-- Step 1 -->
+                        <div class="flex flex-col items-center text-center">
+                            <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center font-bold text-headline-md mb-4">1</div>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-2">Discovery</h4>
+                            <p class="text-label-lg text-on-surface-variant">Analyzing goals, target audience, and brand requirements.</p>
+                        </div>
+                        <!-- Step 2 -->
+                        <div class="flex flex-col items-center text-center">
+                            <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center font-bold text-headline-md mb-4">2</div>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-2">Blueprint</h4>
+                            <p class="text-label-lg text-on-surface-variant">Wireframing and architecting the user journey and site map.</p>
+                        </div>
+                        <!-- Step 3 -->
+                        <div class="flex flex-col items-center text-center">
+                            <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center font-bold text-headline-md mb-4">3</div>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-2">Creation</h4>
+                            <p class="text-label-lg text-on-surface-variant">High-fidelity UI design and front-end development phase.</p>
+                        </div>
+                        <!-- Step 4 -->
+                        <div class="flex flex-col items-center text-center">
+                            <div class="w-16 h-16 rounded-full bg-action-yellow text-primary flex items-center justify-center font-bold text-headline-md mb-4">4</div>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-2">Launch</h4>
+                            <p class="text-label-lg text-on-surface-variant">Testing, optimization, and final deployment to production.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pricing Plans Section -->
+            <section class="py-20 bg-white">
+                <div class="container mx-auto px-margin-mobile">
+                    <div class="text-center mb-16">
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Transparent Pricing</h2>
+                        <p class="text-on-surface-variant">Choose the plan that fits your business stage.</p>
+                    </div>
+                    <div class="space-y-8">
+                        <!-- Basic Plan -->
+                        <div class="bg-white border border-outline-variant rounded p-stack-lg flex flex-col shadow-sm">
+                            <div class="mb-6">
+                                <h3 class="font-headline-md text-headline-md text-primary">Basic</h3>
+                                <div class="mt-2 flex items-baseline">
+                                    <span class="text-label-lg font-bold align-top">$</span>
+                                    <span class="text-display-lg-mobile font-extrabold">2,499</span>
+                                    <span class="text-on-surface-variant text-label-lg ml-1">/project</span>
+                                </div>
+                            </div>
+                            <div class="space-y-3 mb-8">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                                    <span class="text-label-lg">Single Page Design</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                                    <span class="text-label-lg">Responsive Layout</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                                    <span class="text-label-lg">Standard SEO Setup</span>
+                                </div>
+                            </div>
+                            <a href="book.html" class="w-full bg-surface-container-high text-primary py-2 rounded font-bold hover:bg-surface-variant transition-colors text-center block">Select Basic</a>
+                        </div>
+                        <!-- Professional Plan -->
+                        <div class="bg-white border-2 border-action-yellow rounded p-stack-lg flex flex-col shadow-sm">
+                            <div class="mb-6">
+                                <h3 class="font-headline-md text-headline-md text-primary">Professional</h3>
+                                <div class="mt-2 flex items-baseline">
+                                    <span class="text-label-lg font-bold align-top">$</span>
+                                    <span class="text-display-lg-mobile font-extrabold">5,999</span>
+                                    <span class="text-on-surface-variant text-label-lg ml-1">/project</span>
+                                </div>
+                            </div>
+                            <div class="space-y-3 mb-8">
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                                    <span class="text-label-lg">Multi-Page Design</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                                    <span class="text-label-lg">Custom Integrations</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <span class="material-symbols-outlined text-green-600 text-sm">check_circle</span>
+                                    <span class="text-label-lg">Advanced SEO Setup</span>
+                                </div>
+                            </div>
+                            <a href="book.html" class="w-full bg-action-yellow text-primary py-2 rounded font-bold hover:bg-[#E48900] transition-colors text-center block">Select Professional</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- BottomNavBar -->
+        <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 pb-safe bg-surface-mid border-t border-outline-variant shadow-lg">
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="index.html">
+                <span class="material-symbols-outlined" data-icon="home">home</span>
+                <span class="font-label-sm text-label-sm">Home</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-action-yellow font-bold active:scale-95 transition-transform" href="service.html">
+                <span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+                <span class="font-label-sm text-label-sm">Services</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="case_study.html">
+                <span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                <span class="font-label-sm text-label-sm">Portfolio</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="contact.html">
+                <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                <span class="font-label-sm text-label-sm">Contact</span>
+            </a>
+        </nav>
+
+        <!-- Footer -->
+        <footer class="w-full py-stack-lg px-margin-mobile flex flex-col items-center gap-base bg-surface-mid text-white">
+            <div class="text-white font-bold text-headline-md mb-2">DesignAgency</div>
+            <div class="flex flex-wrap justify-center gap-4 mb-4 text-on-tertiary-container font-label-sm">
+                <a class="hover:text-action-yellow transition-colors" href="#">Privacy Policy</a>
+                <a class="hover:text-action-yellow transition-colors" href="#">Terms of Service</a>
+                <a class="hover:text-action-yellow transition-colors" href="contact.html">Contact Us</a>
+            </div>
+            <div class="text-white font-label-sm text-label-sm opacity-60">© 2024 DesignAgency. All rights reserved.</div>
+        </footer>
+    </div>
+
+    <!-- Navigation Drawer for mobile/tablet menus -->
+    <div class="fixed inset-0 bg-black/50 z-[100] hidden transition-opacity duration-300" id="drawer">
+        <div class="fixed inset-y-0 left-0 z-[60] overflow-y-auto bg-surface-container-lowest w-4/5 max-w-sm h-full shadow-2xl transition-transform duration-300 -translate-x-full" id="drawerContent">
+            <div class="p-stack-lg bg-surface-variant flex items-center gap-stack-md">
+                <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white" data-icon="person">person</span>
+                </div>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary">Hello, Sign In</h3>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Manage Projects</p>
+                </div>
+            </div>
+            <nav class="p-stack-md flex flex-col gap-1">
+                <a class="flex items-center gap-stack-md p-stack-md bg-surface-variant text-primary font-bold rounded" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="palette">palette</span> UI/UX Design
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> E-commerce
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="token">token</span> Branding
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="trending_up">trending_up</span> SEO Strategy
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="book.html">
+                    <span class="material-symbols-outlined" data-icon="support_agent">support_agent</span> Consultation
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Simple Interaction Logic for Nav Drawer
+        const menuBtns = document.querySelectorAll('[data-icon="menu"]');
+        const drawer = document.getElementById('drawer');
+        const drawerContent = document.getElementById('drawerContent');
+
+        function toggleDrawer() {
+            if (drawer.classList.contains('hidden')) {
+                drawer.classList.remove('hidden');
+                setTimeout(() => {
+                    drawerContent.classList.remove('-translate-x-full');
+                }, 10);
+            } else {
+                drawerContent.classList.add('-translate-x-full');
+                setTimeout(() => {
+                    drawer.classList.add('hidden');
+                }, 300);
+            }
+        }
+
+        menuBtns.forEach(btn => {
+            btn.addEventListener('click', toggleDrawer);
+        });
+
+        drawer.addEventListener('click', (e) => {
+            if (e.target === drawer) toggleDrawer();
+        });
+    </script>
+</body>
+</html>

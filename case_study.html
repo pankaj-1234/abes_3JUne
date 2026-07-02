@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Elite Fashion UI | Case Study | DesignAgency</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f7fafa",
+                        "white": "#FFFFFF",
+                        "surface-container": "#ebeeee",
+                        "background": "#f7fafa",
+                        "primary": "#0e1a28",
+                        "surface-mid": "#232F3E",
+                        "on-surface-variant": "#44474c",
+                        "on-background": "#181c1d",
+                        "secondary-container": "#fe9800",
+                        "surface": "#f7fafa",
+                        "outline-variant": "#c5c6cc",
+                        "surface-container-high": "#e6e9e9",
+                        "secondary-fixed-dim": "#ffb86f",
+                        "inverse-primary": "#bbc7db",
+                        "tertiary-fixed-dim": "#c1c7d2",
+                        "on-secondary-container": "#643900",
+                        "on-secondary-fixed": "#2c1600",
+                        "inverse-surface": "#2d3131",
+                        "tertiary-container": "#292f38",
+                        "primary-container": "#232f3e",
+                        "tertiary": "#141a22",
+                        "secondary": "#8a5100",
+                        "primary-fixed-dim": "#bbc7db",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#535f70",
+                        "surface-variant": "#e0e3e3",
+                        "on-tertiary-fixed-variant": "#414750",
+                        "outline": "#75777c",
+                        "on-primary-container": "#8a97a9",
+                        "on-tertiary-fixed": "#161c24",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#9196a1",
+                        "action-yellow": "#FF9900",
+                        "surface-container-low": "#f1f4f4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#3c4858",
+                        "background-gray": "#EAEDED",
+                        "surface-dark": "#131921",
+                        "inverse-on-surface": "#eef1f1",
+                        "surface-container-highest": "#e0e3e3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-surface": "#181c1d",
+                        "tertiary-fixed": "#dde3ee",
+                        "primary-fixed": "#d7e3f7",
+                        "surface-dim": "#d7dbdb",
+                        "on-primary-fixed": "#101c2b",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #EAEDED; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .bento-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+        .hero-clip { clip-path: polygon(0 0, 100% 0, 100% 95%, 0 100%); }
+    </style>
+</head>
+<body class="bg-background-gray font-body-md text-on-surface selection:bg-action-yellow selection:text-white">
+
+    <!-- Responsive Desktop-first Layout (with Mobile Bottom Nav support) -->
+    <!-- TopNavBar -->
+    <header class="bg-surface-dark docked full-width top-0 sticky z-50 shadow-sm">
+        <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-base max-w-container-max mx-auto h-16">
+            <div class="flex items-center gap-4 md:gap-gutter">
+                <span class="material-symbols-outlined text-white cursor-pointer md:hidden" data-icon="menu">menu</span>
+                <a class="font-display-lg text-display-lg font-extrabold text-white tracking-tight" href="index.html">DesignAgency</a>
+                <nav class="hidden md:flex items-center gap-stack-lg ml-6">
+                    <a class="font-label-lg text-label-lg text-white/80 hover:text-white transition-colors duration-200" href="index.html">Home</a>
+                    <a class="font-label-lg text-label-lg text-white/80 hover:text-white transition-colors duration-200" href="service.html">Services</a>
+                    <a class="font-label-lg text-label-lg text-action-yellow border-b-2 border-action-yellow pb-1" href="case_study.html">Portfolio</a>
+                    <a class="font-label-lg text-label-lg text-white/80 hover:text-white transition-colors duration-200" href="contact.html">Contact</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-stack-md">
+                <a href="book.html" class="px-6 py-2 bg-action-yellow text-primary font-label-lg rounded-[4px] hover:bg-[#E48900] transition-all transform active:scale-95 text-center block">Start a Project</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pb-20 md:pb-0">
+        <!-- Cinematic Hero Section -->
+        <section class="relative w-full h-[60vh] md:h-[700px] overflow-hidden hero-clip bg-primary">
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-black/40 z-10"></div>
+                <img class="w-full h-full object-cover" data-alt="High Fashion Editorial" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCPbFHOALeWU7YASmqOoXWGFzDRO8aCK98hTsHUaJQ4l7pTQF4y5AnWc1w1tCdsakgkmfbLinSYuf-EkK1AX7pNS-oYY-Lnn8kFr5FBV7JOzjmZZAp2tRDpOH2MxmK3z8CSr_zcJoIomYhoz2Mo_f4v1h4tXJrhWP_3mI6tNEyhS43A3i_BAjKoakwLeXSk-mxTFvlAcabaBvlGHz0r8Cr7lNF8wx8x5jANT9cDS3nsZqa0qSX-cZd"/>
+            </div>
+            <div class="relative z-20 flex flex-col justify-end h-full px-margin-mobile md:px-margin-desktop pb-stack-lg max-w-container-max mx-auto text-white">
+                <div class="w-full md:w-2/3 lg:w-1/2 space-y-stack-md mb-12 md:mb-24">
+                    <span class="bg-action-yellow text-primary font-label-lg px-4 py-1 inline-block uppercase tracking-widest rounded-sm">Case Study</span>
+                    <h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg font-extrabold leading-tight">Elite Fashion UI: Redefining Digital Luxury</h1>
+                    <p class="font-body-lg text-body-lg text-white/90 max-w-xl">
+                        How we transformed a legacy e-commerce platform into a high-performance, immersive shopping experience for the modern aesthetic enthusiast.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Briefing Section -->
+        <section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-gutter border-b border-outline-variant/20 pb-stack-lg">
+                <div>
+                    <h4 class="font-label-sm text-label-sm uppercase text-outline mb-2">Client</h4>
+                    <p class="font-headline-md text-headline-md">Elite Couture</p>
+                </div>
+                <div>
+                    <h4 class="font-label-sm text-label-sm uppercase text-outline mb-2">Role</h4>
+                    <p class="font-headline-md text-headline-md">UI/UX Strategy</p>
+                </div>
+                <div>
+                    <h4 class="font-label-sm text-label-sm uppercase text-outline mb-2">Timeline</h4>
+                    <p class="font-headline-md text-headline-md">16 Weeks</p>
+                </div>
+                <div>
+                    <h4 class="font-label-sm text-label-sm uppercase text-outline mb-2">Industry</h4>
+                    <p class="font-headline-md text-headline-md">Luxury Retail</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Challenge Section -->
+        <section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="flex flex-col md:flex-row gap-gutter">
+                <div class="md:w-1/3">
+                    <h2 class="font-headline-lg text-headline-lg text-primary sticky top-24">The Challenge</h2>
+                </div>
+                <div class="md:w-2/3 space-y-stack-md">
+                    <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Elite Couture's existing interface was failing to communicate the premium nature of their collections. High bounce rates on product pages and a fragmented mobile experience were resulting in a significant loss of potential high-value conversions. 
+                    </p>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        The objective was clear: create a digital environment that feels as exclusive and well-crafted as the garments themselves, while optimizing the path to purchase for global consumers.
+                    </p>
+                    <div class="pt-stack-md">
+                        <img class="w-full aspect-video object-cover rounded-lg shadow-sm border border-outline-variant/10" data-alt="Wireframe split comparison" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBN__gtvqsqs2Sz0P8u7ODx8I7rdydmkU8RPjRMQN6WChPy96ocHBeR_hX20WjDjgH1copeCFx8WICjEwHgUFDVyG3hJ6SKs99Adp4eN6bA87LB3WO8Ki_DpMBAl5OdPkgOoRhvsFfLd-rirFCOw76ITdP28znoCEE1_YTSD58_SY_l-vOYCuDPVAGHR1O39duKq__Eq4-TcaRWS3fgvFf6zK7ISAY0bphdilLDWe2Mnct6eo29w3by"/>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solution Gallery (Bento Style) -->
+        <section class="py-stack-lg bg-white overflow-hidden">
+            <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+                <div class="mb-stack-lg text-center font-display-lg">
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Solution</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">
+                        A functional minimalist design system that prioritizes product storytelling through high-fidelity imagery and intentional whitespace.
+                    </p>
+                </div>
+                <div class="bento-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="col-span-12 md:col-span-8 h-[300px] md:h-[500px] group relative overflow-hidden rounded-xl border border-outline-variant/20 shadow-sm transition-all hover:shadow-lg">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Immersive Mobile App Mockup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuiHne8fkYZLugzaoyazClzSi2jVPFTOt-7koSB8uTgV1IyaQD2obk7ROPrUQ2Ao4v0IbAvFpgSP3Dx1SstVcY07mXxnJBVOnau7rHgLN3agxheRfVLuQyONb5sjWQYgzGUAPVJ-d2cU1GmV8X-q_w9vTsaaplBauI3QkGjx0HthypaZbd-W5S1H9gI23zGAGrW79-fc_PAhwbOJgSYLBsYMhJDceMair_eNojvciQpOYTeVfvvffk"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-6 md:p-8 text-white">
+                            <h3 class="font-headline-md text-headline-md">Immersive Landing Flow</h3>
+                            <p class="font-body-md opacity-90 max-w-md">Reducing friction with a gesture-based exploration that mimics a physical magazine.</p>
+                        </div>
+                    </div>
+                    <!-- Feature Card 2 -->
+                    <div class="col-span-12 md:col-span-4 h-[300px] md:h-[500px] flex flex-col gap-6">
+                        <div class="h-1/2 bg-background-gray rounded-xl p-6 md:p-8 border border-outline-variant/20 flex flex-col justify-center text-center">
+                            <span class="material-symbols-outlined text-action-yellow text-5xl mb-4" data-icon="grid_view">grid_view</span>
+                            <h4 class="font-headline-md text-headline-md text-primary mb-2">Dynamic Grids</h4>
+                            <p class="font-body-md text-on-surface-variant">Adaptive layouts for seamless cross-device consistency.</p>
+                        </div>
+                        <div class="h-1/2 group relative overflow-hidden rounded-xl border border-outline-variant/20">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="UI Product Filter details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx9-41fliwuEa5LLuI7YEXA_tQCTYlz3vhvnEFwR6zG8UtH-n6JaF8fG6d9MOu7_KInb99GC0-bt-zAXuvB-18TY452YBu5SUBQhrwjPRxRBbkOusX9jwav3cJ5obSxs7x6_8B3zOJbeVLbIxKLyO0zrGXNBOwbFB2cFCdEIjoTEGBZb82TCsNDkE5VfSYV68XDYcCyW1m_aRpcPMOrofTIwJeb2Qd8-C1kfDZyI4ssZsDjyyFM0a7"/>
+                        </div>
+                    </div>
+                    <!-- Feature Card 3 -->
+                    <div class="col-span-12 md:col-span-4 h-[300px] md:h-[400px] group relative overflow-hidden rounded-xl border border-outline-variant/20">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Checkout view mockup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwUodNvhnAffRRBKhtrK1AJft8DnpT8gBHyCEAa7rOtTONQb4rk_iy7wZpwUz6ye3vyelNMRB0u-iYdMxp0ohmoQFt3gEwNrklmEK9xAFN0eEaQwUkWh2mqzWVQ8cbWoYvLrz6jMpIzc2cEd5He-jsKngE0U2m2F1IAVc5kbQIcnc7V5FlZRDzbBs4KOLeAQLStH7A1quHQYhXIAbOumXUlPR3m29ad0JYQtH2zpFjOJiK1u37VnEh"/>
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                    </div>
+                    <!-- Feature Card 4 -->
+                    <div class="col-span-12 md:col-span-8 h-[300px] md:h-[400px] bg-surface-dark rounded-xl p-8 md:p-12 flex items-center">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full text-white">
+                            <div class="space-y-2">
+                                <h4 class="font-headline-md text-headline-md text-action-yellow">Micro-Interactions</h4>
+                                <p class="font-body-md text-white/70">Subtle haptic feedback and custom animations designed to delight the user at every touchpoint.</p>
+                            </div>
+                            <div class="space-y-2">
+                                <h4 class="font-headline-md text-headline-md text-action-yellow">Dark Mode Ready</h4>
+                                <p class="font-body-md text-white/70">A meticulously crafted dark theme that preserves brand integrity during late-night browsing sessions.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="py-16 md:py-24 bg-primary text-white">
+            <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+                <h2 class="font-label-lg text-label-lg text-action-yellow uppercase tracking-widest mb-12">The Results</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+                    <div class="space-y-4 p-8 border border-white/10 rounded-lg hover:border-action-yellow/50 transition-colors">
+                        <div class="font-display-lg text-[48px] md:text-[64px] leading-none text-action-yellow font-extrabold">+45%</div>
+                        <p class="font-headline-md text-headline-md">Conversion Rate</p>
+                        <p class="font-body-md text-white/60">Across all primary product categories post-launch.</p>
+                    </div>
+                    <div class="space-y-4 p-8 border border-white/10 rounded-lg bg-white/5 hover:border-action-yellow/50 transition-colors">
+                        <div class="font-display-lg text-[48px] md:text-[64px] leading-none text-action-yellow font-extrabold">-22%</div>
+                        <p class="font-headline-md text-headline-md">Bounce Rate</p>
+                        <p class="font-body-md text-white/60">Significant improvement in initial engagement and retention.</p>
+                    </div>
+                    <div class="space-y-4 p-8 border border-white/10 rounded-lg hover:border-action-yellow/50 transition-colors">
+                        <div class="font-display-lg text-[48px] md:text-[64px] leading-none text-action-yellow font-extrabold">3.2min</div>
+                        <p class="font-headline-md text-headline-md">Session Depth</p>
+                        <p class="font-body-md text-white/60">Increased time spent exploring seasonal lookbooks.</p>
+                    </div>
+                </div>
+                <div class="mt-16 md:mt-20">
+                    <a href="index.html#portfolio" class="px-12 py-4 bg-action-yellow text-primary font-headline-md rounded-lg hover:bg-[#E48900] transition-all transform hover:-translate-y-1 active:translate-y-0 inline-block text-center font-bold">
+                        View More Projects
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="max-w-4xl mx-auto text-center">
+                <span class="material-symbols-outlined text-action-yellow text-6xl mb-6" data-icon="format_quote">format_quote</span>
+                <p class="font-headline-md md:font-headline-lg text-headline-md md:text-headline-lg text-primary italic leading-tight mb-8">
+                    "Stratos Design didn't just build us a website; they architected a digital flagship store. The results speak for themselves, but the craftsmanship of the UI is what truly sets us apart."
+                </p>
+                <div class="flex items-center justify-center gap-4">
+                    <div class="w-16 h-16 rounded-full overflow-hidden border-2 border-action-yellow">
+                        <img class="w-full h-full object-cover" data-alt="Elena Vorelli Executive Headshot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3ifiIJ71rFoW20wdVW8y_jHbmubPB3K72bPmvtUD8ElZririkOpyWSpjrRnwBEWv7rRTZk-Urh5smhl9bjTqXvUJH1i2Pmywm3XwlVCjs2CMMmaRfNJgZOOUXL9Jj7I24nzC1uJ6pGroM1qyxe8gzNV0XYsI6ld14f4S7IiPhODH9H7WIH1L4IS4rAWDQP-wFQ15wbDJFo4HqThZrfVP-0gicRrBDM5KsAI8bS9J9qy1zxNXwGWry"/>
+                    </div>
+                    <div class="text-left">
+                        <p class="font-bold text-headline-md text-primary">Elena Vorelli</p>
+                        <p class="font-label-lg text-on-surface-variant">Creative Director, Elite Couture</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- BottomNavBar for Mobile (100% Responsive consistency) -->
+    <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 pb-safe bg-surface-mid border-t border-outline-variant shadow-lg md:hidden">
+        <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="index.html">
+            <span class="material-symbols-outlined" data-icon="home">home</span>
+            <span class="font-label-sm text-label-sm">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="service.html">
+            <span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+            <span class="font-label-sm text-label-sm">Services</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-action-yellow font-bold active:scale-95 transition-transform" href="case_study.html">
+            <span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+            <span class="font-label-sm text-label-sm">Portfolio</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="contact.html">
+            <span class="material-symbols-outlined" data-icon="mail">mail</span>
+            <span class="font-label-sm text-label-sm">Contact</span>
+        </a>
+    </nav>
+
+    <!-- Footer -->
+    <footer class="bg-primary dark:bg-surface-dark border-t border-outline-variant/20 py-stack-lg">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-white">
+            <div class="md:col-span-4 space-y-6">
+                <h3 class="font-display-lg-mobile text-display-lg-mobile font-bold text-action-yellow">DesignAgency</h3>
+                <p class="font-body-md text-on-primary-container max-w-xs">Building industrial-scale digital experiences with precision and passion.</p>
+                <div class="flex gap-4">
+                    <a class="text-white/60 hover:text-action-yellow transition-colors" href="#"><span class="material-symbols-outlined" data-icon="public">public</span></a>
+                    <a class="text-white/60 hover:text-action-yellow transition-colors" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+                    <a class="text-white/60 hover:text-action-yellow transition-colors" href="#"><span class="material-symbols-outlined" data-icon="mail">mail</span></a>
+                </div>
+            </div>
+            <div class="md:col-span-2">
+                <h4 class="font-label-lg text-label-lg font-bold mb-6 text-white">Navigation</h4>
+                <ul class="space-y-3">
+                    <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white transition-colors" href="service.html">Expertise</a></li>
+                    <li><a class="font-label-sm text-label-sm text-action-yellow font-bold" href="case_study.html">Case Studies</a></li>
+                    <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white transition-colors" href="index.html#services">About Us</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-2">
+                <h4 class="font-label-lg text-label-lg font-bold mb-6 text-white">Legal</h4>
+                <ul class="space-y-3">
+                    <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+                    <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white transition-colors" href="#">Terms of Service</a></li>
+                    <li><a class="font-label-sm text-label-sm text-on-primary-container hover:text-white transition-colors" href="#">Cookie Settings</a></li>
+                </ul>
+            </div>
+            <div class="md:col-span-4 space-y-6">
+                <h4 class="font-label-lg text-label-lg font-bold mb-6 text-white">Newsletter</h4>
+                <div class="flex">
+                    <input class="w-full bg-white/5 border border-outline-variant/30 px-4 py-2 text-white focus:ring-2 focus:ring-action-yellow outline-none rounded-l-lg" placeholder="Your email address" type="email"/>
+                    <button class="bg-action-yellow text-primary px-6 py-2 font-label-lg rounded-r-lg hover:bg-[#E48900] transition-colors">Subscribe</button>
+                </div>
+            </div>
+            <div class="col-span-12 pt-stack-lg border-t border-outline-variant/10 text-center text-on-primary-container font-label-sm">
+                <p>© 2024 DesignAgency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Navigation Drawer for mobile/tablet menus -->
+    <div class="fixed inset-0 bg-black/50 z-[100] hidden transition-opacity duration-300" id="drawer">
+        <div class="fixed inset-y-0 left-0 z-[60] overflow-y-auto bg-surface-container-lowest w-4/5 max-w-sm h-full shadow-2xl transition-transform duration-300 -translate-x-full" id="drawerContent">
+            <div class="p-stack-lg bg-surface-variant flex items-center gap-stack-md">
+                <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white" data-icon="person">person</span>
+                </div>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary">Hello, Sign In</h3>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Manage Projects</p>
+                </div>
+            </div>
+            <nav class="p-stack-md flex flex-col gap-1">
+                <a class="flex items-center gap-stack-md p-stack-md bg-surface-variant text-primary font-bold rounded" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="palette">palette</span> UI/UX Design
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> E-commerce
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="token">token</span> Branding
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="trending_up">trending_up</span> SEO Strategy
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="book.html">
+                    <span class="material-symbols-outlined" data-icon="support_agent">support_agent</span> Consultation
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Simple Interaction Logic for Nav Drawer
+        const menuBtns = document.querySelectorAll('[data-icon="menu"]');
+        const drawer = document.getElementById('drawer');
+        const drawerContent = document.getElementById('drawerContent');
+
+        function toggleDrawer() {
+            if (drawer.classList.contains('hidden')) {
+                drawer.classList.remove('hidden');
+                setTimeout(() => {
+                    drawerContent.classList.remove('-translate-x-full');
+                }, 10);
+            } else {
+                drawerContent.classList.add('-translate-x-full');
+                setTimeout(() => {
+                    drawer.classList.add('hidden');
+                }, 300);
+            }
+        }
+
+        menuBtns.forEach(btn => {
+            btn.addEventListener('click', toggleDrawer);
+        });
+
+        drawer.addEventListener('click', (e) => {
+            if (e.target === drawer) toggleDrawer();
+        });
+
+        // Smooth scroll reveal observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        // Apply reveal classes to sections
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'ease-out', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Instant reveal for hero
+        const hero = document.querySelector('section');
+        if(hero) {
+            hero.classList.remove('opacity-0', 'translate-y-10');
+            hero.classList.add('opacity-100', 'translate-y-0');
+        }
+    </script>
+</body>
+</html>

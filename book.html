@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Book a Consultation | DesignAgency</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f7fafa",
+                        "white": "#FFFFFF",
+                        "surface-container": "#ebeeee",
+                        "background": "#f7fafa",
+                        "primary": "#0e1a28",
+                        "surface-mid": "#232F3E",
+                        "on-surface-variant": "#44474c",
+                        "on-background": "#181c1d",
+                        "secondary-container": "#fe9800",
+                        "surface": "#f7fafa",
+                        "outline-variant": "#c5c6cc",
+                        "surface-container-high": "#e6e9e9",
+                        "secondary-fixed-dim": "#ffb86f",
+                        "inverse-primary": "#bbc7db",
+                        "tertiary-fixed-dim": "#c1c7d2",
+                        "on-secondary-container": "#643900",
+                        "on-secondary-fixed": "#2c1600",
+                        "inverse-surface": "#2d3131",
+                        "tertiary-container": "#292f38",
+                        "primary-container": "#232f3e",
+                        "tertiary": "#141a22",
+                        "secondary": "#8a5100",
+                        "primary-fixed-dim": "#bbc7db",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#535f70",
+                        "surface-variant": "#e0e3e3",
+                        "on-tertiary-fixed-variant": "#414750",
+                        "outline": "#75777c",
+                        "on-primary-container": "#8a97a9",
+                        "on-tertiary-fixed": "#161c24",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#9196a1",
+                        "action-yellow": "#FF9900",
+                        "surface-container-low": "#f1f4f4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#3c4858",
+                        "background-gray": "#EAEDED",
+                        "surface-dark": "#131921",
+                        "inverse-on-surface": "#eef1f1",
+                        "surface-container-highest": "#e0e3e3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-surface": "#181c1d",
+                        "tertiary-fixed": "#dde3ee",
+                        "primary-fixed": "#d7e3f7",
+                        "surface-dim": "#d7dbdb",
+                        "on-primary-fixed": "#101c2b",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #EAEDED; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center bg-background-gray">
+
+    <!-- TopAppBar -->
+    <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop h-14 bg-surface-dark text-white">
+        <a href="javascript:history.back()" aria-label="Go back" class="flex items-center justify-center p-base">
+            <span class="material-symbols-outlined text-white">arrow_back</span>
+        </a>
+        <a href="index.html" class="font-headline-md text-headline-md font-extrabold text-white">DesignAgency</a>
+        <a href="index.html" aria-label="Close" class="flex items-center justify-center p-base">
+            <span class="material-symbols-outlined text-white">close</span>
+        </a>
+    </header>
+
+    <!-- Main Content Canvas -->
+    <main class="w-full max-w-md md:max-w-xl mx-auto pt-20 pb-stack-lg px-margin-mobile flex-grow md:my-16 md:bg-white md:border md:border-outline-variant/30 md:rounded-xl md:shadow-lg md:p-8">
+        <!-- Progress Stepper -->
+        <div class="mb-stack-lg flex items-center justify-between w-full px-4">
+            <div class="flex flex-col items-center gap-1" id="step-indicator-1">
+                <div class="w-8 h-8 rounded-full bg-action-yellow text-primary-container flex items-center justify-center font-bold font-label-lg text-label-lg transition-colors">1</div>
+                <span class="font-label-sm text-label-sm text-on-surface">Service</span>
+            </div>
+            <div class="flex-grow h-[2px] bg-outline-variant mx-2 -mt-5"></div>
+            <div class="flex flex-col items-center gap-1 opacity-40" id="step-indicator-2">
+                <div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold font-label-lg text-label-lg transition-colors">2</div>
+                <span class="font-label-sm text-label-sm text-on-surface">Time</span>
+            </div>
+            <div class="flex-grow h-[2px] bg-outline-variant mx-2 -mt-5"></div>
+            <div class="flex flex-col items-center gap-1 opacity-40" id="step-indicator-3">
+                <div class="w-8 h-8 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold font-label-lg text-label-lg transition-colors">3</div>
+                <span class="font-label-sm text-label-sm text-on-surface">Brief</span>
+            </div>
+        </div>
+
+        <div class="relative overflow-hidden min-h-[500px]" id="booking-flow">
+            <!-- Step 1: Select Service -->
+            <section class="step-transition w-full space-y-stack-md flex flex-col" id="step-1">
+                <div class="mb-4">
+                    <h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Choose a Service</h1>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Select the core focus of your project for our team.</p>
+                </div>
+                <div class="grid grid-cols-1 gap-base">
+                    <!-- Service Card: UI/UX -->
+                    <button class="w-full text-left bg-surface-container-lowest p-stack-md rounded border border-outline-variant hover:border-action-yellow transition-all flex items-center gap-4 group" onclick="goToStep(2)">
+                        <div class="w-12 h-12 bg-surface-container-high rounded flex items-center justify-center text-primary group-hover:bg-action-yellow group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined" data-icon="palette">palette</span>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-headline-md text-headline-md text-on-surface">UI/UX Design</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">User interfaces and digital experience.</p>
+                        </div>
+                        <span class="material-symbols-outlined text-outline-variant group-hover:text-action-yellow">chevron_right</span>
+                    </button>
+                    <!-- Service Card: E-commerce -->
+                    <button class="w-full text-left bg-surface-container-lowest p-stack-md rounded border border-outline-variant hover:border-action-yellow transition-all flex items-center gap-4 group" onclick="goToStep(2)">
+                        <div class="w-12 h-12 bg-surface-container-high rounded flex items-center justify-center text-primary group-hover:bg-action-yellow group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-headline-md text-headline-md text-on-surface">E-commerce</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Custom storefronts and digital sales.</p>
+                        </div>
+                        <span class="material-symbols-outlined text-outline-variant group-hover:text-action-yellow">chevron_right</span>
+                    </button>
+                    <!-- Service Card: Branding -->
+                    <button class="w-full text-left bg-surface-container-lowest p-stack-md rounded border border-outline-variant hover:border-action-yellow transition-all flex items-center gap-4 group" onclick="goToStep(2)">
+                        <div class="w-12 h-12 bg-surface-container-high rounded flex items-center justify-center text-primary group-hover:bg-action-yellow group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined" data-icon="token">token</span>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-headline-md text-headline-md text-on-surface">Branding</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Visual identity and brand strategy.</p>
+                        </div>
+                        <span class="material-symbols-outlined text-outline-variant group-hover:text-action-yellow">chevron_right</span>
+                    </button>
+                    <!-- Service Card: SEO -->
+                    <button class="w-full text-left bg-surface-container-lowest p-stack-md rounded border border-outline-variant hover:border-action-yellow transition-all flex items-center gap-4 group" onclick="goToStep(2)">
+                        <div class="w-12 h-12 bg-surface-container-high rounded flex items-center justify-center text-primary group-hover:bg-action-yellow group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined" data-icon="trending_up">trending_up</span>
+                        </div>
+                        <div class="flex-grow">
+                            <h3 class="font-headline-md text-headline-md text-on-surface">SEO Strategy</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Growth-focused search optimization.</p>
+                        </div>
+                        <span class="material-symbols-outlined text-outline-variant group-hover:text-action-yellow">chevron_right</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Step 2: Date & Time Picker -->
+            <section class="step-transition hidden opacity-0 translate-x-10 w-full space-y-stack-md" id="step-2">
+                <div class="mb-4">
+                    <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Schedule Date</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Select a time that works for your team.</p>
+                </div>
+                <div class="bg-white rounded border border-outline-variant overflow-hidden shadow-sm">
+                    <!-- Calendar Header -->
+                    <div class="flex items-center justify-between p-4 bg-surface-container-low border-b border-outline-variant">
+                        <button class="p-1 hover:bg-surface-variant rounded-full" type="button"><span class="material-symbols-outlined">chevron_left</span></button>
+                        <span class="font-label-lg text-label-lg font-bold">November 2024</span>
+                        <button class="p-1 hover:bg-surface-variant rounded-full" type="button"><span class="material-symbols-outlined">chevron_right</span></button>
+                    </div>
+                    <!-- Calendar Days -->
+                    <div class="p-2">
+                        <div class="calendar-grid text-center font-label-sm text-label-sm text-on-surface-variant mb-2">
+                            <div>S</div><div>M</div><div>T</div><div>W</div><div>T</div><div>F</div><div>S</div>
+                        </div>
+                        <div class="calendar-grid text-center gap-y-1">
+                            <!-- Placeholder dates -->
+                            <div class="p-2 opacity-20">27</div><div class="p-2 opacity-20">28</div><div class="p-2 opacity-20">29</div><div class="p-2 opacity-20">30</div><div class="p-2 opacity-20">31</div>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">1</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">2</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">3</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">4</button>
+                            <button class="p-2 bg-action-yellow text-white font-bold rounded-lg font-body-md" type="button">5</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">6</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">7</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">8</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">9</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">10</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">11</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">12</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">13</button>
+                            <button class="p-2 hover:bg-surface-container rounded-lg font-body-md" type="button">14</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-base">
+                    <h3 class="font-label-lg text-label-lg font-bold text-on-surface">Available Times</h3>
+                    <div class="flex flex-wrap gap-base">
+                        <button class="px-4 py-2 border border-outline-variant rounded-lg font-label-lg text-label-lg hover:border-action-yellow transition-all bg-white" type="button">09:00 AM</button>
+                        <button class="px-4 py-2 border-2 border-action-yellow rounded-lg font-label-lg text-label-lg bg-secondary-fixed text-on-secondary-container font-bold" type="button">10:30 AM</button>
+                        <button class="px-4 py-2 border border-outline-variant rounded-lg font-label-lg text-label-lg hover:border-action-yellow transition-all bg-white" type="button">01:00 PM</button>
+                        <button class="px-4 py-2 border border-outline-variant rounded-lg font-label-lg text-label-lg hover:border-action-yellow transition-all bg-white" type="button">03:30 PM</button>
+                    </div>
+                </div>
+                <div class="pt-stack-lg flex gap-base">
+                    <button class="flex-1 py-4 border border-outline-variant rounded font-label-lg text-label-lg bg-white font-bold uppercase tracking-wider" onclick="goToStep(1)" type="button">Back</button>
+                    <button class="flex-1 py-4 bg-action-yellow text-primary-container font-bold rounded font-label-lg text-label-lg uppercase tracking-wider hover:bg-[#E48900] transition-colors" onclick="goToStep(3)" type="button">Confirm Time</button>
+                </div>
+            </section>
+
+            <!-- Step 3: Short Brief Form -->
+            <section class="step-transition hidden opacity-0 translate-x-10 w-full space-y-stack-md" id="step-3">
+                <div class="mb-4">
+                    <h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Brief Details</h2>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Tell us a little more about your goals.</p>
+                </div>
+                <form class="space-y-4" id="brief-form">
+                    <div class="space-y-1">
+                        <label class="block font-label-lg text-label-lg text-on-surface font-bold">Company Name</label>
+                        <input class="w-full p-4 border border-outline-variant rounded bg-white text-body-md font-body-md" placeholder="DesignAgency Inc." required="" type="text"/>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="block font-label-lg text-label-lg text-on-surface font-bold">Project Overview</label>
+                        <textarea class="w-full p-4 border border-outline-variant rounded bg-white text-body-md font-body-md resize-none" placeholder="Describe your project goals, audience, and any specific challenges..." required="" rows="5"></textarea>
+                    </div>
+                    <div class="space-y-1">
+                        <label class="block font-label-lg text-label-lg text-on-surface font-bold">Budget Range</label>
+                        <select class="w-full p-4 border border-outline-variant rounded bg-white text-body-md font-body-md appearance-none">
+                            <option>$5k - $10k</option>
+                            <option>$10k - $25k</option>
+                            <option>$25k - $50k</option>
+                            <option>$50k+</option>
+                        </select>
+                    </div>
+                    <div class="pt-stack-lg flex gap-base">
+                        <button class="flex-1 py-4 border border-outline-variant rounded font-label-lg text-label-lg bg-white font-bold uppercase tracking-wider" onclick="goToStep(2)" type="button">Back</button>
+                        <button class="flex-1 py-4 bg-action-yellow text-primary-container font-bold rounded font-label-lg text-label-lg uppercase tracking-wider hover:bg-[#E48900] transition-colors shadow-lg shadow-action-yellow/20" type="submit">Book Now</button>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <!-- Success Modal (Hidden by default) -->
+    <div class="fixed inset-0 z-[100] flex items-center justify-center px-margin-mobile hidden" id="success-modal">
+        <div class="absolute inset-0 bg-surface-dark/80 backdrop-blur-sm"></div>
+        <div class="relative bg-white w-full max-w-sm rounded-xl p-stack-lg text-center space-y-stack-md shadow-2xl transform scale-90 opacity-0 transition-all duration-500" id="modal-content">
+            <div class="w-20 h-20 bg-action-yellow/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <span class="material-symbols-outlined text-action-yellow text-5xl" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            </div>
+            <h2 class="font-headline-lg text-headline-lg text-primary">Booking Confirmed!</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant">We've received your request. A specialist will review your brief and join the meeting on Nov 5th at 10:30 AM.</p>
+            <div class="pt-4">
+                <a href="index.html" class="w-full py-4 bg-primary text-white font-bold rounded font-label-lg text-label-lg uppercase tracking-wider text-center block">Back to Dashboard</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Elements for Premium Feel -->
+    <div class="fixed top-0 right-0 w-full h-full -z-10 overflow-hidden pointer-events-none opacity-20">
+        <div class="absolute top-[-10%] right-[-20%] w-[80%] h-[80%] bg-action-yellow/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-[-10%] left-[-20%] w-[60%] h-[60%] bg-primary/5 rounded-full blur-3xl"></div>
+    </div>
+
+    <script>
+        function goToStep(stepNumber) {
+            const steps = [1, 2, 3];
+            steps.forEach(s => {
+                const stepEl = document.getElementById(`step-${s}`);
+                const indicatorEl = document.getElementById(`step-indicator-${s}`);
+                
+                if (s === stepNumber) {
+                    stepEl.classList.remove('hidden', 'opacity-0', 'translate-x-10');
+                    stepEl.classList.add('flex', 'opacity-100', 'translate-x-0');
+                    indicatorEl.classList.remove('opacity-40');
+                    indicatorEl.querySelector('div').classList.add('bg-action-yellow', 'text-primary-container');
+                    indicatorEl.querySelector('div').classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+                } else {
+                    stepEl.classList.add('hidden', 'opacity-0', 'translate-x-10');
+                    stepEl.classList.remove('flex', 'opacity-100', 'translate-x-0');
+                    if (s > stepNumber) {
+                        indicatorEl.classList.add('opacity-40');
+                        indicatorEl.querySelector('div').classList.remove('bg-action-yellow', 'text-primary-container');
+                        indicatorEl.querySelector('div').classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                    }
+                }
+            });
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Form Submission Interaction
+        document.getElementById('brief-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const modal = document.getElementById('success-modal');
+            const modalContent = document.getElementById('modal-content');
+            
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modalContent.classList.remove('scale-90', 'opacity-0');
+                modalContent.classList.add('scale-100', 'opacity-100');
+            }, 10);
+        });
+
+        // Small Micro-interaction for hover states on mobile
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('touchstart', () => {
+                btn.classList.add('opacity-80', 'scale-95');
+            });
+            btn.addEventListener('touchend', () => {
+                btn.classList.remove('opacity-80', 'scale-95');
+            });
+        });
+    </script>
+</body>
+</html>

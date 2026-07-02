@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>DesignAgency | Elevate Your Digital Presence</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#f7fafa",
+                        "white": "#FFFFFF",
+                        "surface-container": "#ebeeee",
+                        "background": "#f7fafa",
+                        "primary": "#0e1a28",
+                        "surface-mid": "#232F3E",
+                        "on-surface-variant": "#44474c",
+                        "on-background": "#181c1d",
+                        "secondary-container": "#fe9800",
+                        "surface": "#f7fafa",
+                        "outline-variant": "#c5c6cc",
+                        "surface-container-high": "#e6e9e9",
+                        "secondary-fixed-dim": "#ffb86f",
+                        "inverse-primary": "#bbc7db",
+                        "tertiary-fixed-dim": "#c1c7d2",
+                        "on-secondary-container": "#643900",
+                        "on-secondary-fixed": "#2c1600",
+                        "inverse-surface": "#2d3131",
+                        "tertiary-container": "#292f38",
+                        "primary-container": "#232f3e",
+                        "tertiary": "#141a22",
+                        "secondary": "#8a5100",
+                        "primary-fixed-dim": "#bbc7db",
+                        "on-error": "#ffffff",
+                        "secondary-fixed": "#ffdcbd",
+                        "error": "#ba1a1a",
+                        "surface-tint": "#535f70",
+                        "surface-variant": "#e0e3e3",
+                        "on-tertiary-fixed-variant": "#414750",
+                        "outline": "#75777c",
+                        "on-primary-container": "#8a97a9",
+                        "on-tertiary-fixed": "#161c24",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#9196a1",
+                        "action-yellow": "#FF9900",
+                        "surface-container-low": "#f1f4f4",
+                        "on-tertiary": "#ffffff",
+                        "on-primary-fixed-variant": "#3c4858",
+                        "background-gray": "#EAEDED",
+                        "surface-dark": "#131921",
+                        "inverse-on-surface": "#eef1f1",
+                        "surface-container-highest": "#e0e3e3",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#693c00",
+                        "on-surface": "#181c1d",
+                        "tertiary-fixed": "#dde3ee",
+                        "primary-fixed": "#d7e3f7",
+                        "surface-dim": "#d7dbdb",
+                        "on-primary-fixed": "#101c2b",
+                        "on-primary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "48px",
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Hanken Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "label-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"],
+                        "display-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "42px", "letterSpacing": "-0.01em", "fontWeight": "800"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        body { font-family: 'Hanken Grotesk', sans-serif; background-color: #EAEDED; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .service-card:hover { border-color: #FF9900; }
+        .nav-link-active { color: #FF9900; }
+        .mega-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+        .bento-tall { grid-row: span 2; }
+        .bento-wide { grid-column: span 2; }
+        .hero-gradient { background: linear-gradient(180deg, #131921 0%, #232F3E 100%); }
+        .service-card-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+        .shadow-amazon { box-shadow: 0 1px 1px 0 rgba(0,0,0,.1); }
+    </style>
+</head>
+<body class="text-on-surface">
+
+    <!-- ==========================================
+         DESKTOP / TABLET VERSION
+         ========================================== -->
+    <div class="hidden md:block">
+        <!-- TopAppBar -->
+        <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-desktop h-14 bg-surface-dark text-white shadow-none">
+            <div class="flex items-center gap-stack-md">
+                <span class="material-symbols-outlined text-white hover:text-action-yellow cursor-pointer transition-colors" data-icon="menu">menu</span>
+                <a href="index.html" class="text-headline-md font-headline-md font-extrabold text-white">DesignAgency</a>
+            </div>
+            <nav class="hidden md:flex items-center gap-stack-lg">
+                <a class="font-label-lg text-label-lg text-action-yellow transition-colors" href="index.html">Home</a>
+                <a class="font-label-lg text-label-lg text-white hover:text-action-yellow transition-colors" href="service.html">Services</a>
+                <a class="font-label-lg text-label-lg text-white hover:text-action-yellow transition-colors" href="case_study.html">Portfolio</a>
+                <a class="font-label-lg text-label-lg text-white hover:text-action-yellow transition-colors" href="contact.html">Contact</a>
+            </nav>
+            <div class="flex items-center gap-stack-md">
+                <span class="material-symbols-outlined text-white cursor-pointer hover:text-action-yellow" data-icon="shopping_cart">shopping_cart</span>
+            </div>
+        </header>
+
+        <!-- Sub-Nav Tier -->
+        <div class="fixed top-14 left-0 w-full z-40 h-10 bg-surface-mid flex items-center px-margin-desktop overflow-x-auto whitespace-nowrap scrollbar-hide">
+            <div class="flex gap-stack-lg items-center">
+                <a class="text-label-sm font-label-sm text-white hover:underline" href="service.html">UI/UX Design</a>
+                <a class="text-label-sm font-label-sm text-white hover:underline" href="service.html">E-commerce</a>
+                <a class="text-label-sm font-label-sm text-white hover:underline" href="service.html">Branding</a>
+                <a class="text-label-sm font-label-sm text-white hover:underline" href="service.html">SEO Strategy</a>
+                <a class="text-label-sm font-label-sm text-white hover:underline" href="book.html">Consultation</a>
+            </div>
+        </div>
+
+        <main class="pt-24 pb-stack-lg">
+            <!-- Hero Section -->
+            <section class="relative bg-surface-dark py-24 overflow-hidden mb-stack-lg">
+                <div class="max-w-container-max mx-auto px-margin-desktop relative z-10 grid grid-cols-12 items-center gap-gutter">
+                    <div class="col-span-12 md:col-span-7">
+                        <h1 class="font-display-lg text-display-lg text-white mb-stack-md">
+                            Elevate Your <span class="text-action-yellow">Digital Presence</span>
+                        </h1>
+                        <p class="font-body-lg text-body-lg text-on-primary-container max-w-xl mb-stack-lg">
+                            We transform complex operational challenges into streamlined, high-performance digital experiences that drive growth and build lasting customer trust.
+                        </p>
+                        <div class="flex gap-stack-md">
+                            <a href="service.html" class="bg-action-yellow text-primary font-label-lg text-label-lg px-8 py-3 rounded hover:bg-[#E48900] transition-colors font-bold inline-block text-center">
+                                View Pricing
+                            </a>
+                            <a href="case_study.html" class="bg-transparent border border-outline-variant text-white font-label-lg text-label-lg px-8 py-3 rounded hover:bg-white hover:text-primary transition-all inline-block text-center">
+                                Our Portfolio
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-span-12 md:col-span-5 hidden md:block">
+                        <div class="relative w-full aspect-square rounded-xl overflow-hidden shadow-2xl border border-outline-variant/20">
+                            <img class="w-full h-full object-cover" data-alt="Dashboard isometric representation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsbocY9t8Ow2Nto6vGnKL_q2_y7SXFtHaa8IuPdYc9AuO0JGcF-jQBlA51gmqM-ZJ48reE4iEDZMSGGKSONbKCxnWQ_Dru8KzjBswDciyHPPMqnmUr_YcwBzgiVsICgvf3tX6ncrWD6Bu9bZ5ost75xjy61-kgj1sHM3kje78JKyPrlBdy_6tN37DLdY9KHc-0tmBIiBZOqqsspxawpimyjsRWTfG-bCYC_hMIka1UT840ztT9P_Cn"/>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Shop Design Services -->
+            <section class="max-w-container-max mx-auto px-margin-desktop mb-stack-lg" id="services">
+                <h2 class="font-headline-lg text-headline-lg text-primary mb-stack-lg">Shop Design Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+                    <!-- Large Feature Card -->
+                    <div onclick="location.href='service.html'" class="md:col-span-2 md:row-span-2 bg-white p-stack-lg border border-outline-variant rounded-lg flex flex-col justify-between group cursor-pointer service-card transition-all">
+                        <div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-stack-sm">Full Brand Overhaul</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Comprehensive identity package including logo, typography, and visual strategy.</p>
+                            <ul class="space-y-2 mb-stack-lg">
+                                <li class="flex items-center gap-2 font-label-sm text-label-sm text-primary">
+                                    <span class="material-symbols-outlined text-action-yellow" style="font-size: 18px;">check_circle</span> 2-week turnaround
+                                </li>
+                                <li class="flex items-center gap-2 font-label-sm text-label-sm text-primary">
+                                    <span class="material-symbols-outlined text-action-yellow" style="font-size: 18px;">check_circle</span> Full Style Guide
+                                </li>
+                            </ul>
+                        </div>
+                        <img class="w-full h-48 object-cover rounded shadow-sm" data-alt="Stationery branding" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7lseJA6eZnhhclwHxyTrhBMMVUx-wp_pEtqRuZXC2bf5EY982KfSNdKssrRH86StDMN-ElUMEraeQFMElE6uUWe3GXVvUkbwADrHEo2-UWEnL93lRa-vqKOJ44muEYv6KlbwG8Uv8y7FM2Q4KlYd8xCoKGrpsKp9HXXUDzC28ZuXP5XiLGT7r3D4yifvJClcoJ3Y4fUWZ7UITKLNTBoJE3Nlm4NkgJJdNX21nRPVHCFkZxdLGK-jX"/>
+                    </div>
+                    <!-- Secondary Cards -->
+                    <div onclick="location.href='service.html'" class="bg-white p-stack-md border border-outline-variant rounded-lg service-card transition-all cursor-pointer">
+                        <div class="flex justify-between items-start mb-stack-md">
+                            <span class="material-symbols-outlined text-primary text-3xl" data-icon="palette">palette</span>
+                            <span class="bg-secondary-fixed text-on-secondary-fixed text-label-sm px-2 py-0.5 rounded">New</span>
+                        </div>
+                        <h4 class="font-label-lg text-label-lg text-primary mb-1">UI/UX Audit</h4>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant">Identify friction in your customer journey.</p>
+                    </div>
+                    <div onclick="location.href='service.html'" class="bg-white p-stack-md border border-outline-variant rounded-lg service-card transition-all cursor-pointer">
+                        <div class="flex justify-between items-start mb-stack-md">
+                            <span class="material-symbols-outlined text-primary text-3xl" data-icon="shopping_bag">shopping_bag</span>
+                        </div>
+                        <h4 class="font-label-lg text-label-lg text-primary mb-1">E-com Storefront</h4>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant">High-conversion landing pages for products.</p>
+                    </div>
+                    <div onclick="location.href='service.html'" class="bg-white p-stack-md border border-outline-variant rounded-lg service-card transition-all cursor-pointer">
+                        <div class="flex justify-between items-start mb-stack-md">
+                            <span class="material-symbols-outlined text-primary text-3xl" data-icon="trending_up">trending_up</span>
+                        </div>
+                        <h4 class="font-label-lg text-label-lg text-primary mb-1">SEO Blueprint</h4>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant">Dominating the search landscape with design.</p>
+                    </div>
+                    <div onclick="location.href='book.html'" class="bg-white p-stack-md border border-outline-variant rounded-lg service-card transition-all cursor-pointer">
+                        <div class="flex justify-between items-start mb-stack-md">
+                            <span class="material-symbols-outlined text-primary text-3xl" data-icon="support_agent">support_agent</span>
+                        </div>
+                        <h4 class="font-label-lg text-label-lg text-primary mb-1">Consultation</h4>
+                        <p class="font-label-sm text-label-sm text-on-surface-variant">Expert advice on scaling your digital assets.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Must-haves for your brand -->
+            <section class="bg-surface-bright py-stack-lg border-y border-outline-variant mb-stack-lg">
+                <div class="max-w-container-max mx-auto px-margin-desktop">
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-stack-lg">Must-haves for your brand</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+                        <div class="flex flex-col gap-stack-sm p-stack-md bg-white border border-outline-variant rounded shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-full h-40 bg-cover bg-center rounded mb-stack-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD30aB66u7Rop23KfiIWmixXBkzf9wHpZzZNb0sH-HVaDXUUtImGE5TIHThVLI6fnMdjEmLAMbj8Az7pbxmeKBvxpbbjwLKs0vfK9IRq4H9nmrKuuk11yq6cIaH0WRd1SsaB-_cktRPZErCgOIx2M4JRz0DNXk7mH6EAVKVSfnPZ39-62B3ygT_TEUKvsT9vd2krtrPm7uAMwnu3SxMAchZlWcd68w31mgLdA6-bvxaPRECQCEMg7Yd')"></div>
+                            <h3 class="font-label-lg text-label-lg text-primary">Precision Vector Assets</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Scalable graphics that look sharp on any device, from mobile to 4K billboards.</p>
+                        </div>
+                        <div class="flex flex-col gap-stack-sm p-stack-md bg-white border border-outline-variant rounded shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-full h-40 bg-cover bg-center rounded mb-stack-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDa7rnGwE12tN2cXeohnCxNmDehQatfwZaiKsfVj0G-QPJjHw_vVoHzXFu6IfvbAsgy89rKL3ohM8LMZ1NAi7U15QcK3xvgaz3w_-rmx5717gH-DS3M0GUwfbdBzQbMe-mgJURCmpP3u15hBpD9q5n4lXe25JNtj_J2MMNaoHmMj-pB8szkh4ViSQLozv7N_pWmO4feuouSt1A-nU7xBDl-d5_EfF33FeP219EBEphYjoUTpr1Ujo2r')"></div>
+                            <h3 class="font-label-lg text-label-lg text-primary">Responsive Framework</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Our mobile-first approach ensures 100% of your audience gets a premium experience.</p>
+                        </div>
+                        <div class="flex flex-col gap-stack-sm p-stack-md bg-white border border-outline-variant rounded shadow-sm hover:shadow-md transition-shadow">
+                            <div class="w-full h-40 bg-cover bg-center rounded mb-stack-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDVRZySa4FVOaMhmb3B0Xjd3PQC8MnqEMHq4mUiUeRPEFFPIdLD8KvXVPyjuznEHa9xzdwsHQP5yJgWwG0QgUSRzBA2bnx6a6CCVqmBssB3bnM4HOslcVacSthmNxRbjQqYqo_al22dQS_a2xEziwunGwwUVCmhhbrnRoTzQ5gG0oaV5RgY37BXJeYhFOLinA1MlE6yw0s-SjE_0fZ7BLywsUQoAjSWYCybnYSZ5O13BSDBJY7k2RNE')"></div>
+                            <h3 class="font-label-lg text-label-lg text-primary">Conversion Logic</h3>
+                            <p class="font-label-sm text-label-sm text-on-surface-variant">Design that doesn't just look good—it drives your users to take decisive action.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Explore Our Portfolio Gallery -->
+            <section class="max-w-container-max mx-auto px-margin-desktop mb-stack-lg" id="portfolio">
+                <div class="flex justify-between items-end mb-stack-lg">
+                    <div>
+                        <h2 class="font-headline-lg text-headline-lg text-primary">Explore Our Portfolio</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant">A curated showcase of our most impactful collaborations.</p>
+                    </div>
+                    <a href="case_study.html" class="text-secondary font-label-lg text-label-lg hover:underline flex items-center gap-1">
+                        See All Projects <span class="material-symbols-outlined" style="font-size: 16px;">arrow_forward</span>
+                    </a>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div onclick="location.href='case_study.html'" class="relative group cursor-pointer overflow-hidden rounded border border-outline-variant aspect-[3/4] md:row-span-2">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Elite Fashion UI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDaCpnZxA5gdUyMzXr5R8JrCF8fM5ScOGdYlDyFAzuEyyZNFsFmWuCGDFcyxVQBZKmulbk5cLrGqik5ceuxlO9d_UorI0tdadJEIcB1sV0wXDYVyHZqLbZg0EfXcuKbWW2JHUJ70WZJP1Gsdh1zUeW-ax32YUYzdIPS9RQ_T_fk1cGA7njlK7VU9sU5VuXmh2p0uKH8_vdIutSdrsSy3qx1nAoJhd5atmSzjoOpGg2CvZo12YkD4yO"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-stack-md text-white">
+                            <span class="font-label-sm text-label-sm text-action-yellow">Luxury Retail</span>
+                            <h4 class="font-label-lg text-label-lg">Elite Fashion UI</h4>
+                        </div>
+                    </div>
+                    <div onclick="location.href='case_study.html'" class="relative group cursor-pointer overflow-hidden rounded border border-outline-variant aspect-square">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Steel & Oak" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOzQwxKFR5gBBoGAZdtqhAcZn9pVtCkrqVbqPmjTqYejEO9gpbfeQYu-kSukibdHPZlLZBXCqEm4ysPMmbBNVktEMEoiuGDq3Vxs2qFDSO9FTG5zpwUn66dgs6FFL6qY48ij1S_p6mI-HAWGFFxVpkztbiG71AQK9CVND78m20YKtSogqLTAz5wO3E6Qu4HvK2iSKA_xCkJUdB80hkmkOfUiKjkVJh9Uj0cKEtB1GlToPSk0jIc2Nn"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-stack-md text-white">
+                            <span class="font-label-sm text-label-sm text-action-yellow">Retail</span>
+                            <h4 class="font-label-lg text-label-lg">Steel &amp; Oak</h4>
+                        </div>
+                    </div>
+                    <div onclick="location.href='case_study.html'" class="relative group cursor-pointer overflow-hidden rounded border border-outline-variant aspect-square">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Nova Systems" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1UG8GvwRNRUn_NkIOIIFRYSBnQcw2BsvVHCI7irWk8HLKHLjn2Kn4cv7Xh7OFe_F-bRrxIb5qAsW6Gqws0Z5nF2IMgGrBpykn7q__RMIhhAnUhdG_rv3N1TYCTpOoSJPWnwL13HwXflc3myhIeRrO0tILJ9rq6bjX0sNE9zXNoGvPXS_PNIAYbXSZB83TurP7ZCIbsykeye_orStao1XWgKUuvvOxl2LXAJgIgOpPnWUfcgCAkNg_"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-stack-md text-white">
+                            <span class="font-label-sm text-label-sm text-action-yellow">Branding</span>
+                            <h4 class="font-label-lg text-label-lg">Nova Systems</h4>
+                        </div>
+                    </div>
+                    <div onclick="location.href='case_study.html'" class="relative group cursor-pointer overflow-hidden rounded border border-outline-variant aspect-[4/3] md:col-span-2">
+                        <img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="LogiTrack Global" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXJLU0BymN06Zw-dzgnWx6iTi4ncll3g357WRNRa7evscW1KAgUkLtlI3NcHWi5ilLJfiIO12NypNY_uvEA0YaBfJb6iuwe2xD-7R38lmdyKrtJDLfm07nxqNlKmbv5uUx221KUGkJbcs8AaLNzLr47r6h5pT5dOz-gU-YfocDWl673lxPeMCSW8xk-33EGes8P5kvLbgXcD5EZjkjOnLPBOk0tmVvB2SAsmgmCFHEoKL9kbuKxfT-"/>
+                        <div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-stack-md text-white">
+                            <span class="font-label-sm text-label-sm text-action-yellow">SaaS</span>
+                            <h4 class="font-label-lg text-label-lg">LogiTrack Global</h4>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="w-full py-stack-lg px-margin-desktop bg-surface-mid text-white flex flex-col items-center gap-base">
+            <div class="w-full max-w-container-max flex flex-col md:flex-row justify-between items-start md:items-center gap-stack-lg border-b border-outline-variant/30 pb-stack-lg">
+                <div class="flex flex-col gap-2">
+                    <div class="text-white font-bold text-headline-md">DesignAgency</div>
+                    <p class="text-on-tertiary-container font-label-sm text-label-sm max-w-xs">Building the next generation of industrial-scale digital products.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-stack-lg">
+                    <a class="font-label-sm text-label-sm text-on-tertiary-container hover:text-action-yellow transition-colors" href="#">Privacy Policy</a>
+                    <a class="font-label-sm text-label-sm text-on-tertiary-container hover:text-action-yellow transition-colors" href="#">Terms of Service</a>
+                    <a class="font-label-sm text-label-sm text-on-tertiary-container hover:text-action-yellow transition-colors" href="#">Help Center</a>
+                    <a class="font-label-sm text-label-sm text-on-tertiary-container hover:text-action-yellow transition-colors" href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <p class="font-label-sm text-label-sm text-on-tertiary-container mt-stack-md">© 2024 DesignAgency. All rights reserved.</p>
+        </footer>
+    </div>
+
+
+    <!-- ==========================================
+         MOBILE VERSION
+         ========================================== -->
+    <div class="block md:hidden">
+        <!-- TopAppBar -->
+        <header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile h-14 bg-surface-dark">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-white cursor-pointer" data-icon="menu">menu</span>
+                <span class="text-headline-md font-headline-md font-extrabold text-white">DesignAgency</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-white" data-icon="shopping_cart">shopping_cart</span>
+            </div>
+        </header>
+
+        <main class="pt-14 pb-20">
+            <!-- Hero Section -->
+            <section class="hero-gradient px-margin-mobile pt-10 pb-16 text-white relative overflow-hidden">
+                <div class="relative z-10">
+                    <h1 class="font-display-lg-mobile text-display-lg-mobile mb-4 tracking-tight">Elevate Your Digital Presence</h1>
+                    <p class="font-body-md text-body-md text-surface-variant mb-8 max-w-sm">Industry-leading design solutions delivered at scale. Professional, reliable, and results-driven.</p>
+                    <a href="contact.html" class="bg-action-yellow text-primary px-stack-lg py-3 font-label-lg rounded-lg shadow-amazon hover:bg-[#E48900] active:scale-95 transition-all w-full text-center inline-block">
+                        Get Started Today
+                    </a>
+                </div>
+                <!-- Subtle atmospheric glow -->
+                <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-action-yellow/10 rounded-full blur-3xl"></div>
+            </section>
+
+            <!-- Trust Signals Banner -->
+            <div class="bg-[#F3F3F3] py-2 px-margin-mobile text-center">
+                <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Over 1 million projects delivered</span>
+            </div>
+
+            <!-- Services Grid Section -->
+            <section class="px-margin-mobile py-stack-lg">
+                <h2 class="font-headline-md text-headline-md mb-stack-md">Shop Design Services</h2>
+                <div class="service-card-grid">
+                    <!-- Card 1 -->
+                    <div onclick="location.href='service.html'" class="bg-white p-3 rounded shadow-amazon border border-outline-variant flex flex-col cursor-pointer">
+                        <div class="aspect-square mb-2 bg-background-gray rounded overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="Custom Web Design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvF3iQPhLLcm7LSdr_E73xewPG-OAspGuypPdeBCHg-Vum1ZpCZ4aW7gogGq3z-NgmgJfTnjJ7rwep2QC9-vyiFSK9xtvzoXjvMime31snmG4DrR-IqDbCfAfNpV5y-OpyX09YOb454bifiHh5tLNgE9FKlNClcPQ3ExwLNCPOqicoe_azmuoMdV2PrN14JT3z3i3-qyH37edVOQrquwiybdpqI45clxlz-ui_GI9ZEdO_Lw-sAmeo"/>
+                        </div>
+                        <span class="font-label-lg text-label-lg line-clamp-2">Custom Web Design</span>
+                    </div>
+                    <!-- Card 2 -->
+                    <div onclick="location.href='service.html'" class="bg-white p-3 rounded shadow-amazon border border-outline-variant flex flex-col cursor-pointer">
+                        <div class="aspect-square mb-2 bg-background-gray rounded overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="E-commerce Solutions" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbJa27VRz6P-xakLI8nqvKs-rOiXlhtIv3klo9UygKTClgxsU5PWOot-hV9ULEHRCm5ar1eAFLQWvFHJlmypPUTebeXe42MblBvXrbYqCuK1I9Cf6-jj6llPPhacrvc6a_Sx-woCIW7a8Bi2xi2nP5mBEqiD1WEJbiOzRREU4oNyW3cjkdTtKbUjiucYnGPOU5Vowq1CKsKLe8vMkNKAd18Jj5MBiybKuhyPoeYKfCGnGkwGgYn7af"/>
+                        </div>
+                        <span class="font-label-lg text-label-lg line-clamp-2">E-commerce Solutions</span>
+                    </div>
+                    <!-- Card 3 -->
+                    <div onclick="location.href='service.html'" class="bg-white p-3 rounded shadow-amazon border border-outline-variant flex flex-col cursor-pointer">
+                        <div class="aspect-square mb-2 bg-background-gray rounded overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="SEO Strategy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBknbc1DBzHBR2gS7uWZXmJB335RiZcaOaWJUIiI6ego0XaIqnJvCFduuv3_iugD_hZyuRraqJu7d-xchP8sHyUZM4EnQOD9EPyAPXGaRsF4HZ7nw8Pu3OmRAgvWBHEMRBYANi9rpgo1I4rfH_ac2wQcA4FoUCvwHPk9DUXMVBkcBiDs5QSxWLQKD3X0ru5qZkCiSDVJd5-0dhfjXhy918OanFQe9qaZgMLTV5pAHsEfksX1y6ZRYT8"/>
+                        </div>
+                        <span class="font-label-lg text-label-lg line-clamp-2">SEO Strategy</span>
+                    </div>
+                    <!-- Card 4 -->
+                    <div onclick="location.href='service.html'" class="bg-white p-3 rounded shadow-amazon border border-outline-variant flex flex-col cursor-pointer">
+                        <div class="aspect-square mb-2 bg-background-gray rounded overflow-hidden">
+                            <img class="w-full h-full object-cover" data-alt="Brand Identity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa_YJ3zC3syaBHjVGeyhtUKKA-q9y_d6en8pkIHewwsS2HgNmyjRPkoKNtNdIEgPyRCFYzND0xVSKuYdTCfIZsfcyTvoqlDU2rWWwich2pTHacTHWygTO6vSbnWDg-ShUK_VtyTJakxgPNw_TsTY9iug4SPE1KNr-45wQt7nloEW8GhhdTPwYmmlXRbarMU4kCh5ARNOSoEkgauBZrMtBLT65CsCw4YRT3q5jlsiEVtLHqtXF0a9bg"/>
+                        </div>
+                        <span class="font-label-lg text-label-lg line-clamp-2">Brand Identity</span>
+                    </div>
+                </div>
+                <a class="inline-block mt-4 text-secondary font-label-lg hover:underline" href="service.html">See all services</a>
+            </section>
+
+            <!-- Featured Section: Must-haves -->
+            <section class="bg-white py-stack-lg border-y border-outline-variant">
+                <div class="px-margin-mobile">
+                    <h2 class="font-headline-md text-headline-md mb-stack-lg">Must-haves for your brand</h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4 items-start">
+                            <div class="bg-surface-container p-3 rounded-full">
+                                <span class="material-symbols-outlined text-primary text-2xl" data-icon="bolt">bolt</span>
+                            </div>
+                            <div>
+                                <h3 class="font-label-lg text-label-lg font-bold">Fast Turnaround</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Get your high-quality design assets delivered in record time with our optimized workflow.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <div class="bg-surface-container p-3 rounded-full">
+                                <span class="material-symbols-outlined text-primary text-2xl" data-icon="smartphone">smartphone</span>
+                            </div>
+                            <div>
+                                <h3 class="font-label-lg text-label-lg font-bold">Mobile-First</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Every design is built from the ground up to provide seamless experiences on all device sizes.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4 items-start">
+                            <div class="bg-surface-container p-3 rounded-full">
+                                <span class="material-symbols-outlined text-primary text-2xl" data-icon="layers">layers</span>
+                            </div>
+                            <div>
+                                <h3 class="font-label-lg text-label-lg font-bold">Scalable Architecture</h3>
+                                <p class="font-body-md text-body-md text-on-surface-variant">Designs that grow with your business, ensuring consistency across all future touchpoints.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Portfolio Section -->
+            <section class="px-margin-mobile py-stack-lg bg-background-gray">
+                <div class="flex justify-between items-end mb-stack-md">
+                    <h2 class="font-headline-md text-headline-md">Explore Our Portfolio</h2>
+                </div>
+                <div class="flex flex-col gap-gutter">
+                    <!-- Large Vertical Card 1 -->
+                    <div onclick="location.href='case_study.html'" class="bg-white rounded shadow-amazon border border-outline-variant overflow-hidden group cursor-pointer">
+                        <div class="aspect-[3/4] relative">
+                            <img class="w-full h-full object-cover" data-alt="Elite Fashion UI" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgumInUZj3eZbo0Gb-o1sl6rPbdiK_Fw8Af3cQS8RUHy-6HDn5fB2OJS-He9K9Jx2-LigURHPVpI4lmBGhN3130TCtRM_EscHveiOeZv64teBMVv9eGJbl8UVITqEqGCgwCnwdoBeVFEIkal2DY0bAieLIH8rOSDjWdJmNjEpGBcgzFnJJ3Bz5Ed9gA9f2Xrb33iEEKZlEUmEz26mIwzZrFVMAN-weE01JU8ru5bt91Luh7BwNN4m4"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-stack-md">
+                                <div class="text-white">
+                                    <span class="bg-action-yellow text-primary px-2 py-0.5 text-label-sm font-bold rounded mb-2 inline-block">Best Seller</span>
+                                    <h3 class="font-headline-md text-headline-md">Elite Fashion UI</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Large Vertical Card 2 -->
+                    <div onclick="location.href='case_study.html'" class="bg-white rounded shadow-amazon border border-outline-variant overflow-hidden group cursor-pointer">
+                        <div class="aspect-[3/4] relative">
+                            <img class="w-full h-full object-cover" data-alt="FinancePro Platform" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoXfoVcIFdeaKx7iBxaB37iYA1am0_QVF-3VBTDgAuv64__u2I-s9GjBDQLhPDrpVEZQid_zKvDXf4gW6tjJgIeFia1ioFPD2nH3e_xWXHmv-YVTp1ezizCukONNiIVw0vHs8zKHQABEFnWy4svsoC5S_w9Npp2IQ-8Ba_9htdSYPQRg8TzxXDdal8L7oqQUe62aC8bv33pLotCPYMMjNXnYctBM_vtuqHM6WzXEED5L23pzrLBpI0"/>
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-stack-md">
+                                <div class="text-white">
+                                    <span class="bg-action-yellow text-primary px-2 py-0.5 text-label-sm font-bold rounded mb-2 inline-block">New Case Study</span>
+                                    <h3 class="font-headline-md text-headline-md">FinancePro Platform</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-stack-lg text-center">
+                    <a href="case_study.html" class="bg-white border border-outline-variant text-primary px-stack-lg py-3 font-label-lg rounded-lg shadow-amazon w-full hover:bg-gray-50 active:scale-95 transition-all text-center inline-block">
+                        View Full Portfolio
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- BottomNavBar -->
+        <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 pb-safe bg-surface-mid border-t border-outline-variant shadow-lg">
+            <a class="flex flex-col items-center justify-center text-action-yellow font-bold active:scale-95 transition-transform" href="index.html">
+                <span class="material-symbols-outlined" data-icon="home">home</span>
+                <span class="font-label-sm text-label-sm">Home</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="service.html">
+                <span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+                <span class="font-label-sm text-label-sm">Services</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="case_study.html">
+                <span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+                <span class="font-label-sm text-label-sm">Portfolio</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-white opacity-80 hover:opacity-100 active:scale-95 transition-transform" href="contact.html">
+                <span class="material-symbols-outlined" data-icon="mail">mail</span>
+                <span class="font-label-sm text-label-sm">Contact</span>
+            </a>
+        </nav>
+
+        <!-- Footer -->
+        <footer class="w-full py-stack-lg px-margin-mobile flex flex-col items-center gap-base bg-surface-mid">
+            <div class="text-white font-bold text-headline-md mb-2">DesignAgency</div>
+            <div class="flex flex-wrap justify-center gap-4 mb-4">
+                <a class="text-on-tertiary-container font-label-sm text-label-sm hover:text-action-yellow transition-colors" href="#">Privacy Policy</a>
+                <a class="text-on-tertiary-container font-label-sm text-label-sm hover:text-action-yellow transition-colors" href="#">Terms of Service</a>
+                <a class="text-on-tertiary-container font-label-sm text-label-sm hover:text-action-yellow transition-colors" href="#">Help Center</a>
+                <a class="text-on-tertiary-container font-label-sm text-label-sm hover:text-action-yellow transition-colors" href="contact.html">Contact Us</a>
+            </div>
+            <div class="text-white font-label-sm text-label-sm opacity-60">© 2024 DesignAgency. All rights reserved.</div>
+        </footer>
+    </div>
+
+    <!-- Navigation Drawer for mobile/tablet menus -->
+    <div class="fixed inset-0 bg-black/50 z-[100] hidden transition-opacity duration-300" id="drawer">
+        <div class="fixed inset-y-0 left-0 z-[60] overflow-y-auto bg-surface-container-lowest w-4/5 max-w-sm h-full shadow-2xl transition-transform duration-300 -translate-x-full" id="drawerContent">
+            <div class="p-stack-lg bg-surface-variant flex items-center gap-stack-md">
+                <div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-white" data-icon="person">person</span>
+                </div>
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary">Hello, Sign In</h3>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Manage Projects</p>
+                </div>
+            </div>
+            <nav class="p-stack-md flex flex-col gap-1">
+                <a class="flex items-center gap-stack-md p-stack-md bg-surface-variant text-primary font-bold rounded" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="palette">palette</span> UI/UX Design
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span> E-commerce
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="token">token</span> Branding
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="service.html">
+                    <span class="material-symbols-outlined" data-icon="trending_up">trending_up</span> SEO Strategy
+                </a>
+                <a class="flex items-center gap-stack-md p-stack-md text-on-surface-variant hover:bg-surface-container-high rounded transition-colors" href="book.html">
+                    <span class="material-symbols-outlined" data-icon="support_agent">support_agent</span> Consultation
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Simple Interaction Logic for Nav Drawer
+        const menuBtns = document.querySelectorAll('[data-icon="menu"]');
+        const drawer = document.getElementById('drawer');
+        const drawerContent = document.getElementById('drawerContent');
+
+        function toggleDrawer() {
+            if (drawer.classList.contains('hidden')) {
+                drawer.classList.remove('hidden');
+                setTimeout(() => {
+                    drawerContent.classList.remove('-translate-x-full');
+                }, 10);
+            } else {
+                drawerContent.classList.add('-translate-x-full');
+                setTimeout(() => {
+                    drawer.classList.add('hidden');
+                }, 300);
+            }
+        }
+
+        menuBtns.forEach(btn => {
+            btn.addEventListener('click', toggleDrawer);
+        });
+
+        drawer.addEventListener('click', (e) => {
+            if (e.target === drawer) toggleDrawer();
+        });
+
+        // Micro-interaction for cards
+        document.querySelectorAll('.service-card-grid > div').forEach(card => {
+            card.addEventListener('touchstart', () => {
+                card.style.transform = 'scale(0.98)';
+                card.style.transition = 'transform 0.1s';
+            });
+            card.addEventListener('touchend', () => {
+                card.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
